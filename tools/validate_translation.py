@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-import json
+"""Check a translations_<lang>.json file (en.xml key -> translation) against
+the English: known keys, same placeholders, same tags, similar length."""
 import re
 import sys
 
-CDATA = re.compile(r"<!\[CDATA\[(.*?)\]\]>", re.S)
+from lang_keys import english, load_translation
+
 PLACEHOLDER = re.compile(r"%[A-Za-z0-9]")
 TAG = re.compile(r"<[^>]+>")
 
@@ -22,37 +24,42 @@ def main():
         sys.exit(2)
     path = sys.argv[1]
 
-    with open("en.xml", encoding="utf-8") as f:
-        english = set(CDATA.findall(f.read()))
-    with open(path, encoding="utf-8") as f:
-        trans = json.load(f)
+    en = english()
+    try:
+        trans = load_translation(path)
+    except ValueError as e:
+        print(f"ERROR     {e}")
+        sys.exit(1)
 
     errors = 0
     warnings = 0
-    unknown = 0
     translated = 0
 
-    for src, dst in trans.items():
+    for key, dst in trans.items():
+        if not isinstance(dst, str):
+            errors += 1
+            print(f"TYPE      {key}: the value must be a string")
+            continue
+        src = en.get(key)
+        if src is None:
+            errors += 1
+            print(f"UNKNOWN   {key}: no such key in en.xml (see en.json)")
+            continue
         if not dst:
             continue
         translated += 1
-        if src not in english:
-            unknown += 1
-            if unknown <= 10:
-                print(f"UNKNOWN   key is not present in en.xml: {src!r}")
-            continue
         if placeholders(src) != placeholders(dst):
             errors += 1
-            print(f"PLACEHOLD {src!r}")
+            print(f"PLACEHOLD {key}: {src!r}")
             print(f"          {placeholders(src)} != {placeholders(dst)}")
         if tags(src) != tags(dst):
             errors += 1
-            print(f"TAGS      {src!r}")
+            print(f"TAGS      {key}: {src!r}")
             print(f"          {tags(src)} != {tags(dst)}")
         if len(dst) > len(src) + 8:
             warnings += 1
 
-    print(f"\n{path}: {translated} translated, {errors} errors, {warnings} length warnings, {unknown} unknown keys")
+    print(f"\n{path}: {translated} / {len(en)} translated, {errors} errors, {warnings} length warnings")
     if errors:
         sys.exit(1)
 
