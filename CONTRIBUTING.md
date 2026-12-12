@@ -22,8 +22,19 @@ placeholder or tag errors will fail the check.
 
 ## Rules
 
-Each entry maps an **English string** (the key) to your translation (the value).
-Only edit the value. Never edit the key, and never edit `en.xml`.
+Each entry maps a **key** to your translation (the value):
+
+```json
+"items.knife": "Couteau",
+"options_vid_preset_values.param[1]": "Moyen",
+```
+
+The key names one string of the game. Look it up in `en.json` to see its
+English text (`"items.knife": "Knife"`). Only edit the value. Never edit the
+key, and never edit `en.xml` or `en.json`.
+
+Because every string has its own key, the same English word used in two places
+(a button and a title, say) can be translated differently in each.
 
 ### Keep placeholders
 

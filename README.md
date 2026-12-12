@@ -49,16 +49,33 @@ directly.
 
 - `en.xml` is the English master. Every translatable string lives inside a
   `<![CDATA[ ... ]]>` block.
-- `translations_<lang>.json` maps each **English string** to its translation:
+- Every string has a **key**: the path of element names leading to it in
+  `en.xml`, joined with dots. When a parent repeats a name, the first keeps the
+  bare name and the next ones get `[1]`, `[2]`, ...
+
+  ```xml
+  <level><![CDATA[Level %s]]></level>                 <!-- level -->
+  <items>
+    <knife><![CDATA[Knife]]></knife>                  <!-- items.knife -->
+  </items>
+  <options_vid_preset_values>
+    <param><![CDATA[Low]]></param>                    <!-- options_vid_preset_values.param -->
+    <param><![CDATA[Medium]]></param>                 <!-- options_vid_preset_values.param[1] -->
+  </options_vid_preset_values>
+  ```
+
+- `en.json` lists every key with its English text. It is generated from
+  `en.xml` (`python3 tools/lang_keys.py`) and is there to read, not to edit.
+- `translations_<lang>.json` maps each **key** to its translation:
 
   ```json
   {
-    "Level %s": "Niveau %s",
-    "Get more": "Obtenir plus"
+    "level": "Niveau %s",
+    "items.knife": "Couteau"
   }
   ```
 
-- The build tool copies `en.xml` and replaces each English string with its
+- The build tool copies `en.xml` and replaces the text of each key with its
   translation, producing `<lang>.xml.gz`, which the game server serves in place
   of the English file.
 - An empty value (`""`) means "not translated yet" and stays English in-game.
@@ -67,11 +84,14 @@ directly.
 
 ```
 en.xml                     English source (reference only, do not edit)
+en.json                    Every key with its English text (generated, do not edit)
 languages.xml              List of languages offered in-game
 translations_<lang>.json   The editable translation dictionaries
 tools/build_translation.py Build a <lang>.xml.gz from a dictionary
 tools/validate_translation.py  Check placeholders, tags and length
 tools/new_language.py      Create an empty dictionary for a new language
+tools/lang_keys.py         The keys of en.xml; regenerates en.json
+tools/migrate_to_keys.py   Convert an old English-text-keyed file to keys
 ```
 
 Built `*.xml` / `*.xml.gz` files are generated and are not committed.
@@ -79,7 +99,8 @@ Built `*.xml` / `*.xml.gz` files are generated and are not committed.
 ## Edit a translation
 
 1. Open the `translations_<lang>.json` file for your language.
-2. Find the English string (the key) and edit its value.
+2. Find the string's key (search `en.json` for the English text to get it) and
+   edit its value.
 3. Keep these intact — see [CONTRIBUTING.md](CONTRIBUTING.md) for details:
    - **Placeholders** like `%s`, `%d`, `%u` — same ones, same count.
    - **HTML tags** like `<br/>`, `<b>`, `<font color="#...">` — same tags.
@@ -102,13 +123,25 @@ python3 tools/build_translation.py <lang> translations_<lang>.json
 
 ```bash
 python3 tools/new_language.py <lang>      # e.g. pl, tr
-# creates translations_<lang>.json with every English string, empty
+# creates translations_<lang>.json with every key, empty
 ```
 
 Translate the entries, then open a pull request. A maintainer adds the language
 to `languages.xml` and to the website language selector.
 
+## Older branches (English text as key)
+
+Translation files used to be keyed on the English text. A branch started
+before the switch can be converted, then merged as usual:
+
+```bash
+python3 tools/migrate_to_keys.py translations_<lang>.json
+```
+
 ## For maintainers
+
+When `en.xml` changes, run `python3 tools/lang_keys.py` to regenerate
+`en.json` (CI checks that it is up to date).
 
 Merged `translations_<lang>.json` files are copied into the game data
 (`deadnet game/data/lang/`), rebuilt with `build_translation.py`, and deployed.
