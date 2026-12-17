@@ -13,8 +13,10 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.x'
-      - name: Check en.json matches en.xml
+      - name: Check en.json matches en.xml, and client.json's keys
         run: python3 tools/lang_keys.py --check
+      - name: Check the review list
+        run: python3 tools/review_list.py --check
       - name: Validate every language file
         run: |
           status=0
@@ -23,3 +25,10 @@ jobs:
             python3 tools/validate_translation.py "$f" || status=1
           done
           exit $status
+      - name: Build every language file
+        run: |
+          for f in translations_*.json; do
+            lang=${f#translations_}
+            python3 tools/build_translation.py "${lang%.json}" "$f"
+          done
+          python3 -c "import glob, xml.dom.minidom as m; [m.parse(f) for f in glob.glob('*.xml')]"

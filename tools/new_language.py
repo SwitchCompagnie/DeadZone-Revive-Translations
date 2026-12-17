@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Create translations_<lang>.json with every en.xml key and an empty value."""
+"""Create translations_<lang>.json with every key of en.xml and client.json and an empty value."""
 import sys
 
-from lang_keys import dump_json, english
+from lang_keys import all_english, dump_json
 
 
 def main():
@@ -11,11 +11,11 @@ def main():
         sys.exit(2)
     lang = sys.argv[1]
 
-    keys = english()
+    keys = all_english()
     path = f"translations_{lang}.json"
     dump_json({k: "" for k in keys}, path)
 
-    print(f"wrote {path} with {len(keys)} keys to translate (empty = stays English; English text in en.json)")
+    print(f"wrote {path} with {len(keys)} keys to translate (empty = stays English; English text in en.json and client.json)")
 
 
 if __name__ == "__main__":

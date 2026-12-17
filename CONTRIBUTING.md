@@ -31,7 +31,8 @@ Each entry maps a **key** to your translation (the value):
 
 The key names one string of the game. Look it up in `en.json` to see its
 English text (`"items.knife": "Knife"`). Only edit the value. Never edit the
-key, and never edit `en.xml` or `en.json`.
+key, and never edit `en.xml` or `en.json`. The keys at the end of the file are
+the web and Godot clients' own texts; their English is in `client.json`.
 
 Because every string has its own key, the same English word used in two places
 (a button and a title, say) can be translated differently in each.

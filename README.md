@@ -66,7 +66,11 @@ directly.
 
 - `en.json` lists every key with its English text. It is generated from
   `en.xml` (`python3 tools/lang_keys.py`) and is there to read, not to edit.
-- `translations_<lang>.json` maps each **key** to its translation:
+- `client.json` lists the texts `en.xml` does not have: the ones the web client
+  and the Godot client added themselves (see below). Same kind of keys, English
+  as the value.
+- `translations_<lang>.json` maps each **key** (of `en.xml` first, then of
+  `client.json`) to its translation:
 
   ```json
   {
@@ -76,21 +80,51 @@ directly.
   ```
 
 - The build tool copies `en.xml` and replaces the text of each key with its
-  translation, producing `<lang>.xml.gz`, which the game server serves in place
-  of the English file.
+  translation, then adds the texts of `client.json`, producing `<lang>.xml.gz`,
+  which the game server serves in place of the English file. The Flash game
+  never asks for the added keys, so it shows the same as without them.
 - An empty value (`""`) means "not translated yet" and stays English in-game.
+
+## The clients' own texts
+
+The web (React) and Godot clients have options, buttons and messages the
+original game did not. Their English is in `client.json`, and they are
+translated in the same `translations_<lang>.json` files as the rest.
+
+- The **web client** reads them by key from the built `<lang>.xml.gz`
+  (`Language.getString`), with the English in its code as a fallback.
+- The **Godot client** has this repository as a submodule and looks its texts up
+  by their English, so an English text it uses must stay exactly as in its code.
+- Use a key of `en.xml` when the game already has the text, and one key for both
+  clients when they show the same text.
+- A few keys (`stat.…`, `blds.…`) are texts the Revive server added to the game.
+
+To add a text: add its key and English to `client.json`, and the key to every
+`translations_<lang>.json` (`""` if not translated yet). Never reuse or rename a
+key: a text that changes its meaning gets a new one.
+
+### Machine translations to review
+
+`needs_review.json` lists, per language, the keys translated by machine that
+nobody has checked. `python3 tools/review_list.py <lang>` shows them with their
+English. Remove a key from the list once its translation is checked. The texts
+that came from the Godot client are first translations made for that client, not
+by the community: they are not in the list, but corrections are welcome.
 
 ## Repository layout
 
 ```
 en.xml                     English source (reference only, do not edit)
 en.json                    Every key with its English text (generated, do not edit)
+client.json                The clients' own texts: key -> English
+needs_review.json          Machine translations still to be checked, per language
 languages.xml              List of languages offered in-game
 translations_<lang>.json   The editable translation dictionaries
 tools/build_translation.py Build a <lang>.xml.gz from a dictionary
 tools/validate_translation.py  Check placeholders, tags and length
 tools/new_language.py      Create an empty dictionary for a new language
 tools/lang_keys.py         The keys of en.xml; regenerates en.json
+tools/review_list.py       Show the machine translations to check
 tools/migrate_to_keys.py   Convert an old English-text-keyed file to keys
 ```
 
@@ -99,7 +133,7 @@ Built `*.xml` / `*.xml.gz` files are generated and are not committed.
 ## Edit a translation
 
 1. Open the `translations_<lang>.json` file for your language.
-2. Find the string's key (search `en.json` for the English text to get it) and
+2. Find the string's key (search `en.json` and `client.json` for the English text to get it) and
    edit its value.
 3. Keep these intact — see [CONTRIBUTING.md](CONTRIBUTING.md) for details:
    - **Placeholders** like `%s`, `%d`, `%u` — same ones, same count.
@@ -141,7 +175,8 @@ python3 tools/migrate_to_keys.py translations_<lang>.json
 ## For maintainers
 
 When `en.xml` changes, run `python3 tools/lang_keys.py` to regenerate
-`en.json` (CI checks that it is up to date).
+`en.json` (CI checks that it is up to date, and that no key of `client.json` is
+also in `en.xml`).
 
 Merged `translations_<lang>.json` files are copied into the game data
 (`deadnet game/data/lang/`), rebuilt with `build_translation.py`, and deployed.

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Check a translations_<lang>.json file (en.xml key -> translation) against
+"""Check a translations_<lang>.json file (key -> translation) against
 the English: known keys, same placeholders, same tags, similar length."""
 import re
 import sys
 
-from lang_keys import english, load_translation
+from lang_keys import all_english, load_translation
 
-PLACEHOLDER = re.compile(r"%[A-Za-z0-9]")
+PLACEHOLDER = re.compile(r"%(?:[A-Za-z]|[0-9](?![0-9]))")  # not a percentage ("%100" in Turkish)
 TAG = re.compile(r"<[^>]+>")
 
 
@@ -24,7 +24,7 @@ def main():
         sys.exit(2)
     path = sys.argv[1]
 
-    en = english()
+    en = all_english()
     try:
         trans = load_translation(path)
     except ValueError as e:
@@ -43,7 +43,7 @@ def main():
         src = en.get(key)
         if src is None:
             errors += 1
-            print(f"UNKNOWN   {key}: no such key in en.xml (see en.json)")
+            print(f"UNKNOWN   {key}: no such key (see en.json and client.json)")
             continue
         if not dst:
             continue
