@@ -19,7 +19,10 @@ name, the first keeps the bare name and the next ones get [1], [2], ...
 Run it directly to regenerate en.json (key -> English) from en.xml:
 
     python3 tools/lang_keys.py           # write en.json
-    python3 tools/lang_keys.py --check   # fail if en.json is out of date
+    python3 tools/lang_keys.py --check   # fail if en.json is out of date, or client.json is wrong
+
+client.json holds the texts en.xml does not have (the web and Godot clients'
+own), as key -> English, with the same kind of keys.
 """
 import json
 import re
@@ -28,6 +31,8 @@ from collections import Counter
 
 EN_XML = "en.xml"
 EN_JSON = "en.json"
+CLIENT_JSON = "client.json"
+NAME = re.compile(r"[A-Za-z_][A-Za-z0-9_-]*")
 
 TOKEN = re.compile(
     r"<!--.*?-->"                       # comment
@@ -48,9 +53,11 @@ class Leaf:
         self.key, self.english, self.start, self.end = key, english, start, end
 
 
-def leaves(text):
-    """The text leaves of en.xml's <data>, in document order."""
+def scan(text):
+    """The text leaves of en.xml's <data>, in document order, and where each
+    element with children ends (key -> position of its end tag, "" for <data>)."""
     out = []
+    ends = {}
     stack = []  # (key prefix for children, Counter of child names)
     inside = False
     for m in TOKEN.finditer(text):
@@ -69,6 +76,7 @@ def leaves(text):
                 stack.append((key + ".", Counter()))
         elif m.group("end"):
             if inside:
+                ends[stack[-1][0][:-1]] = m.start()
                 stack.pop()
                 if not stack:
                     inside = False
@@ -79,7 +87,14 @@ def leaves(text):
     repeated = [k for k, c in keys.items() if c > 1]
     if repeated:
         raise ValueError(f"en.xml: several texts share a key: {repeated[:5]}")
-    return out
+    for key in keys:
+        ends.pop(key, None)  # a text, not a section
+    return out, ends
+
+
+def leaves(text):
+    """The text leaves of en.xml's <data>, in document order."""
+    return scan(text)[0]
 
 
 def read_en(path=EN_XML):
@@ -91,6 +106,36 @@ def read_en(path=EN_XML):
 def english(path=EN_XML):
     """key -> English text, in document order."""
     return {leaf.key: leaf.english for leaf in read_en(path)[1]}
+
+
+def client(path=CLIENT_JSON):
+    """key -> English text of the clients' own texts."""
+    return load_translation(path)
+
+
+def all_english():
+    """key -> English text of every string a translation file can have."""
+    return {**english(), **client()}
+
+
+def client_problems(text, texts):
+    """What stops client.json's keys from being added to en.xml."""
+    found, ends = scan(text)
+    taken = {leaf.key for leaf in found}
+    own = set(texts)
+    out = []
+    for key, value in texts.items():
+        names = key.split(".")
+        parents = {".".join(names[:i]) for i in range(1, len(names))}
+        if not all(NAME.fullmatch(n) for n in names):
+            out.append(f"{key}: not a valid key (letters, digits, _ and -, joined with dots)")
+        elif key in taken or key in ends:
+            out.append(f"{key}: en.xml already has it")
+        elif parents & (taken | own):
+            out.append(f"{key}: {sorted(parents & (taken | own))[0]} is a text, not a section")
+        if not isinstance(value, str) or not value.strip() or "]]>" in value:
+            out.append(f"{key}: needs an English text")
+    return out
 
 
 def load_translation(path):
@@ -129,6 +174,13 @@ def main():
             print(f"{EN_JSON} is out of date: run python3 tools/lang_keys.py")
             sys.exit(1)
         print(f"{EN_JSON} is up to date ({len(en)} keys)")
+        own = client()
+        problems = client_problems(read_en()[0], own)
+        for p in problems:
+            print(f"{CLIENT_JSON}: {p}")
+        if problems:
+            sys.exit(1)
+        print(f"{CLIENT_JSON} is right ({len(own)} keys)")
         return
     dump_json(en, EN_JSON)
     print(f"wrote {EN_JSON} with {len(en)} keys")
