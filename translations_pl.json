@@ -11224,6 +11224,7 @@
  "options_discord_status": "STATUS DISCORD",
  "options_language": "JĘZYK",
  "options_gfx_lighting": "OŚWIETLENIE",
+ "options_gfx_enhanced_lighting": "",
  "options_gfx_tone_mapping_ambient_occlusion_and": "Mapowanie tonów, okluzja otoczenia i miękkie cienie.",
  "options_gfx_gpu_particles": "CZĄSTECZKI GPU",
  "options_gfx_blood_dust_smoke_and_explosions": "Krew, kurz, dym i wybuchy rysowane przez kartę graficzną: szybciej w dużych walkach.",

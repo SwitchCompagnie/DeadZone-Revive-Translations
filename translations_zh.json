@@ -11224,6 +11224,7 @@
  "options_discord_status": "DISCORD 状态",
  "options_language": "语言",
  "options_gfx_lighting": "光照",
+ "options_gfx_enhanced_lighting": "",
  "options_gfx_tone_mapping_ambient_occlusion_and": "色调映射、环境光遮蔽和柔和阴影。",
  "options_gfx_gpu_particles": "GPU 粒子",
  "options_gfx_blood_dust_smoke_and_explosions": "血液、灰尘、烟雾和爆炸由显卡绘制：大型战斗中更快。",

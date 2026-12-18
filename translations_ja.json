@@ -11224,6 +11224,7 @@
  "options_discord_status": "DISCORD ステータス",
  "options_language": "言語",
  "options_gfx_lighting": "ライティング",
+ "options_gfx_enhanced_lighting": "",
  "options_gfx_tone_mapping_ambient_occlusion_and": "トーンマッピング、アンビエントオクルージョン、ソフトシャドウ。",
  "options_gfx_gpu_particles": "GPU パーティクル",
  "options_gfx_blood_dust_smoke_and_explosions": "血、ほこり、煙、爆発をグラフィックカードで描画：大規模な戦闘で高速です。",
