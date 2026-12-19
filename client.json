@@ -512,5 +512,8 @@
  "controls_throw_an_aimed_grenade": "Throw an aimed grenade",
  "controls_left_click": "Left click",
  "favorite_schematic_favourite_list_this_schematic_first": "Favourite: list this schematic first",
- "favorite_schematic_unfavourite_list_this_schematic_in": "Unfavourite: list this schematic in its usual place"
+ "favorite_schematic_unfavourite_list_this_schematic_in": "Unfavourite: list this schematic in its usual place",
+ "squad_layout_list": "LIST",
+ "squad_layout_show_list": "Show every survivor here, in a list that scrolls",
+ "squad_layout_show_slots": "Show the squad slots; click one to pick in a two-column window"
 }

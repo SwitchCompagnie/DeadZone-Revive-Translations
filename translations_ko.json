@@ -11445,5 +11445,8 @@
  "controls_throw_an_aimed_grenade": "조준한 수류탄 투척",
  "controls_left_click": "왼쪽 클릭",
  "favorite_schematic_favourite_list_this_schematic_first": "즐겨찾기: 이 설계도를 맨 앞에 표시",
- "favorite_schematic_unfavourite_list_this_schematic_in": "즐겨찾기 해제: 이 설계도를 원래 위치에 표시"
+ "favorite_schematic_unfavourite_list_this_schematic_in": "즐겨찾기 해제: 이 설계도를 원래 위치에 표시",
+ "squad_layout_list": "목록",
+ "squad_layout_show_list": "모든 생존자를 여기에 스크롤 목록으로 표시",
+ "squad_layout_show_slots": "분대 칸 표시: 칸을 클릭하면 두 열 창에서 선택"
 }

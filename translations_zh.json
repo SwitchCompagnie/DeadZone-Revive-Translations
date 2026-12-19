@@ -11445,5 +11445,8 @@
  "controls_throw_an_aimed_grenade": "投掷已瞄准的手雷",
  "controls_left_click": "左键单击",
  "favorite_schematic_favourite_list_this_schematic_first": "收藏：将此图纸排在最前",
- "favorite_schematic_unfavourite_list_this_schematic_in": "取消收藏：将此图纸放回原来的位置"
+ "favorite_schematic_unfavourite_list_this_schematic_in": "取消收藏：将此图纸放回原来的位置",
+ "squad_layout_list": "列表",
+ "squad_layout_show_list": "在此以滚动列表显示所有幸存者",
+ "squad_layout_show_slots": "显示小队栏位；点击栏位在双列窗口中选择"
 }

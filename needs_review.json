@@ -8,7 +8,10 @@
   "tooltip_favorite_schematic_remove",
   "loadout_preview_previous",
   "inventory_only_favorites",
-  "survivor_sort_class"
+  "survivor_sort_class",
+  "squad_layout_list",
+  "squad_layout_show_list",
+  "squad_layout_show_slots"
  ],
  "el": [
   "crafting_pick_ok",
@@ -19,7 +22,10 @@
   "tooltip_favorite_schematic_remove",
   "loadout_preview_previous",
   "inventory_only_favorites",
-  "survivor_sort_class"
+  "survivor_sort_class",
+  "squad_layout_list",
+  "squad_layout_show_list",
+  "squad_layout_show_slots"
  ],
  "es": [
   "crafting_pick_ok",
@@ -30,7 +36,10 @@
   "tooltip_favorite_schematic_remove",
   "loadout_preview_previous",
   "inventory_only_favorites",
-  "survivor_sort_class"
+  "survivor_sort_class",
+  "squad_layout_list",
+  "squad_layout_show_list",
+  "squad_layout_show_slots"
  ],
  "fr": [
   "crafting_pick_ok",
@@ -41,7 +50,10 @@
   "tooltip_favorite_schematic_remove",
   "loadout_preview_previous",
   "inventory_only_favorites",
-  "survivor_sort_class"
+  "survivor_sort_class",
+  "squad_layout_list",
+  "squad_layout_show_list",
+  "squad_layout_show_slots"
  ],
  "it": [
   "crafting_pick_ok",
@@ -52,7 +64,10 @@
   "tooltip_favorite_schematic_remove",
   "loadout_preview_previous",
   "inventory_only_favorites",
-  "survivor_sort_class"
+  "survivor_sort_class",
+  "squad_layout_list",
+  "squad_layout_show_list",
+  "squad_layout_show_slots"
  ],
  "ja": [
   "crafting_pick_ok",
@@ -63,7 +78,10 @@
   "tooltip_favorite_schematic_remove",
   "loadout_preview_previous",
   "inventory_only_favorites",
-  "survivor_sort_class"
+  "survivor_sort_class",
+  "squad_layout_list",
+  "squad_layout_show_list",
+  "squad_layout_show_slots"
  ],
  "ko": [
   "crafting_pick_ok",
@@ -74,7 +92,10 @@
   "tooltip_favorite_schematic_remove",
   "loadout_preview_previous",
   "inventory_only_favorites",
-  "survivor_sort_class"
+  "survivor_sort_class",
+  "squad_layout_list",
+  "squad_layout_show_list",
+  "squad_layout_show_slots"
  ],
  "nl": [
   "crafting_pick_ok",
@@ -85,7 +106,10 @@
   "tooltip_favorite_schematic_remove",
   "loadout_preview_previous",
   "inventory_only_favorites",
-  "survivor_sort_class"
+  "survivor_sort_class",
+  "squad_layout_list",
+  "squad_layout_show_list",
+  "squad_layout_show_slots"
  ],
  "pl": [
   "crafting_pick_ok",
@@ -96,7 +120,10 @@
   "tooltip_favorite_schematic_remove",
   "loadout_preview_previous",
   "inventory_only_favorites",
-  "survivor_sort_class"
+  "survivor_sort_class",
+  "squad_layout_list",
+  "squad_layout_show_list",
+  "squad_layout_show_slots"
  ],
  "pt": [
   "crafting_pick_ok",
@@ -107,7 +134,10 @@
   "tooltip_favorite_schematic_remove",
   "loadout_preview_previous",
   "inventory_only_favorites",
-  "survivor_sort_class"
+  "survivor_sort_class",
+  "squad_layout_list",
+  "squad_layout_show_list",
+  "squad_layout_show_slots"
  ],
  "ru": [
   "crafting_pick_ok",
@@ -118,7 +148,10 @@
   "tooltip_favorite_schematic_remove",
   "loadout_preview_previous",
   "inventory_only_favorites",
-  "survivor_sort_class"
+  "survivor_sort_class",
+  "squad_layout_list",
+  "squad_layout_show_list",
+  "squad_layout_show_slots"
  ],
  "tr": [
   "crafting_pick_ok",
@@ -129,7 +162,10 @@
   "tooltip_favorite_schematic_remove",
   "loadout_preview_previous",
   "inventory_only_favorites",
-  "survivor_sort_class"
+  "survivor_sort_class",
+  "squad_layout_list",
+  "squad_layout_show_list",
+  "squad_layout_show_slots"
  ],
  "zh": [
   "crafting_pick_ok",
@@ -140,6 +176,9 @@
   "tooltip_favorite_schematic_remove",
   "loadout_preview_previous",
   "inventory_only_favorites",
-  "survivor_sort_class"
+  "survivor_sort_class",
+  "squad_layout_list",
+  "squad_layout_show_list",
+  "squad_layout_show_slots"
  ]
 }

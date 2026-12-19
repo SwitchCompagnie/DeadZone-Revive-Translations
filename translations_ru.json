@@ -11445,5 +11445,8 @@
  "controls_throw_an_aimed_grenade": "Бросить нацеленную гранату",
  "controls_left_click": "Левый клик",
  "favorite_schematic_favourite_list_this_schematic_first": "Избранное: показывать эту схему первой",
- "favorite_schematic_unfavourite_list_this_schematic_in": "Убрать из избранного: показывать эту схему на обычном месте"
+ "favorite_schematic_unfavourite_list_this_schematic_in": "Убрать из избранного: показывать эту схему на обычном месте",
+ "squad_layout_list": "СПИСОК",
+ "squad_layout_show_list": "Показать здесь всех выживших прокручиваемым списком",
+ "squad_layout_show_slots": "Показать места отряда; нажмите на одно, чтобы выбрать в окне из двух столбцов"
 }

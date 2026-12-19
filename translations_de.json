@@ -11445,5 +11445,8 @@
  "controls_throw_an_aimed_grenade": "Gezielte Granate werfen",
  "controls_left_click": "Linksklick",
  "favorite_schematic_favourite_list_this_schematic_first": "Favorit: dieses Schema zuerst anzeigen",
- "favorite_schematic_unfavourite_list_this_schematic_in": "Aus den Favoriten entfernen: dieses Schema an seinem üblichen Platz anzeigen"
+ "favorite_schematic_unfavourite_list_this_schematic_in": "Aus den Favoriten entfernen: dieses Schema an seinem üblichen Platz anzeigen",
+ "squad_layout_list": "LISTE",
+ "squad_layout_show_list": "Alle Überlebenden hier in einer scrollbaren Liste anzeigen",
+ "squad_layout_show_slots": "Truppplätze anzeigen; auf einen klicken, um in einem zweispaltigen Fenster auszuwählen"
 }
