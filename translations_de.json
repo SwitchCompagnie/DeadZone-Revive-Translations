@@ -11224,6 +11224,7 @@
  "options_discord_status": "DISCORD-STATUS",
  "options_language": "SPRACHE",
  "options_gfx_lighting": "BELEUCHTUNG",
+ "options_gfx_enhanced_lighting": "",
  "options_gfx_tone_mapping_ambient_occlusion_and": "Tonemapping, Umgebungsverdeckung und weiche Schatten.",
  "options_gfx_gpu_particles": "GPU-PARTIKEL",
  "options_gfx_blood_dust_smoke_and_explosions": "Blut, Staub, Rauch und Explosionen von der Grafikkarte gezeichnet: schneller in großen Kämpfen.",

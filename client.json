@@ -291,6 +291,7 @@
  "options_discord_status": "DISCORD STATUS",
  "options_language": "LANGUAGE",
  "options_gfx_lighting": "LIGHTING",
+ "options_gfx_enhanced_lighting": "ENHANCED LIGHTING",
  "options_gfx_tone_mapping_ambient_occlusion_and": "Tone mapping, ambient occlusion and soft shadows.",
  "options_gfx_gpu_particles": "GPU PARTICLES",
  "options_gfx_blood_dust_smoke_and_explosions": "Blood, dust, smoke and explosions drawn by the graphics card: faster in big fights.",
