@@ -11445,5 +11445,8 @@
  "controls_throw_an_aimed_grenade": "Lancia la granata mirata",
  "controls_left_click": "Clic sinistro",
  "favorite_schematic_favourite_list_this_schematic_first": "Preferito: mostra questo schema per primo",
- "favorite_schematic_unfavourite_list_this_schematic_in": "Rimuovi dai preferiti: mostra questo schema al suo posto abituale"
+ "favorite_schematic_unfavourite_list_this_schematic_in": "Rimuovi dai preferiti: mostra questo schema al suo posto abituale",
+ "squad_layout_list": "ELENCO",
+ "squad_layout_show_list": "Mostra qui tutti i sopravvissuti, in un elenco scorrevole",
+ "squad_layout_show_slots": "Mostra i posti della squadra; clicca su uno per scegliere in una finestra a due colonne"
 }

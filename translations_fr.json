@@ -11445,5 +11445,8 @@
  "controls_throw_an_aimed_grenade": "Lancer la grenade visée",
  "controls_left_click": "Clic gauche",
  "favorite_schematic_favourite_list_this_schematic_first": "Favori : afficher ce schéma en premier",
- "favorite_schematic_unfavourite_list_this_schematic_in": "Retirer des favoris : afficher ce schéma à sa place habituelle"
+ "favorite_schematic_unfavourite_list_this_schematic_in": "Retirer des favoris : afficher ce schéma à sa place habituelle",
+ "squad_layout_list": "LISTE",
+ "squad_layout_show_list": "Afficher ici tous les survivants, dans une liste défilante",
+ "squad_layout_show_slots": "Afficher les places de l'escouade ; cliquez sur l'une pour choisir dans une fenêtre à deux colonnes"
 }

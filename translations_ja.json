@@ -11445,5 +11445,8 @@
  "controls_throw_an_aimed_grenade": "照準中のグレネードを投げる",
  "controls_left_click": "左クリック",
  "favorite_schematic_favourite_list_this_schematic_first": "お気に入り：この設計図を先頭に表示",
- "favorite_schematic_unfavourite_list_this_schematic_in": "お気に入り解除：この設計図を通常の位置に表示"
+ "favorite_schematic_unfavourite_list_this_schematic_in": "お気に入り解除：この設計図を通常の位置に表示",
+ "squad_layout_list": "一覧",
+ "squad_layout_show_list": "すべての生存者をここにスクロール一覧で表示",
+ "squad_layout_show_slots": "部隊の枠を表示（枠をクリックすると2列のウィンドウで選択）"
 }

@@ -11445,5 +11445,8 @@
  "controls_throw_an_aimed_grenade": "Lanzar la granada apuntada",
  "controls_left_click": "Clic izquierdo",
  "favorite_schematic_favourite_list_this_schematic_first": "Favorito: mostrar este esquema primero",
- "favorite_schematic_unfavourite_list_this_schematic_in": "Quitar de favoritos: mostrar este esquema en su lugar habitual"
+ "favorite_schematic_unfavourite_list_this_schematic_in": "Quitar de favoritos: mostrar este esquema en su lugar habitual",
+ "squad_layout_list": "LISTA",
+ "squad_layout_show_list": "Mostrar aquí todos los supervivientes, en una lista desplazable",
+ "squad_layout_show_slots": "Mostrar los puestos de la escuadra; pulsa uno para elegir en una ventana de dos columnas"
 }

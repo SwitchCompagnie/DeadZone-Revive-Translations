@@ -11445,5 +11445,8 @@
  "controls_throw_an_aimed_grenade": "Gerichte granaat gooien",
  "controls_left_click": "Linksklik",
  "favorite_schematic_favourite_list_this_schematic_first": "Favoriet: dit schema bovenaan tonen",
- "favorite_schematic_unfavourite_list_this_schematic_in": "Uit favorieten: dit schema op zijn gewone plek tonen"
+ "favorite_schematic_unfavourite_list_this_schematic_in": "Uit favorieten: dit schema op zijn gewone plek tonen",
+ "squad_layout_list": "LIJST",
+ "squad_layout_show_list": "Alle overlevenden hier tonen, in een schuifbare lijst",
+ "squad_layout_show_slots": "De plaatsen van de ploeg tonen; klik er een aan om in een venster met twee kolommen te kiezen"
 }

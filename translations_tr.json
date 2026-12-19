@@ -11445,5 +11445,8 @@
  "controls_throw_an_aimed_grenade": "Nişan alınan el bombasını at",
  "controls_left_click": "Sol tık",
  "favorite_schematic_favourite_list_this_schematic_first": "Favori: bu şemayı en başta listeler",
- "favorite_schematic_unfavourite_list_this_schematic_in": "Favorilerden çıkar: bu şemayı her zamanki yerinde listeler"
+ "favorite_schematic_unfavourite_list_this_schematic_in": "Favorilerden çıkar: bu şemayı her zamanki yerinde listeler",
+ "squad_layout_list": "LİSTE",
+ "squad_layout_show_list": "Tüm hayatta kalanları burada kaydırılabilir bir listede göster",
+ "squad_layout_show_slots": "Ekip yuvalarını göster; iki sütunlu pencerede seçmek için birine tıkla"
 }

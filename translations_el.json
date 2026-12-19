@@ -11445,5 +11445,8 @@
  "controls_throw_an_aimed_grenade": "Ρίψη της στοχευμένης χειροβομβίδας",
  "controls_left_click": "Αριστερό κλικ",
  "favorite_schematic_favourite_list_this_schematic_first": "Αγαπημένο: εμφάνιση αυτού του σχεδίου πρώτο",
- "favorite_schematic_unfavourite_list_this_schematic_in": "Αφαίρεση από τα αγαπημένα: εμφάνιση αυτού του σχεδίου στη συνήθη θέση του"
+ "favorite_schematic_unfavourite_list_this_schematic_in": "Αφαίρεση από τα αγαπημένα: εμφάνιση αυτού του σχεδίου στη συνήθη θέση του",
+ "squad_layout_list": "ΛΙΣΤΑ",
+ "squad_layout_show_list": "Εμφάνιση όλων των επιζώντων εδώ, σε κυλιόμενη λίστα",
+ "squad_layout_show_slots": "Εμφάνιση των θέσεων της ομάδας· κάντε κλικ σε μία για επιλογή σε παράθυρο δύο στηλών"
 }
