@@ -515,5 +515,14 @@
  "favorite_schematic_unfavourite_list_this_schematic_in": "Unfavourite: list this schematic in its usual place",
  "squad_layout_list": "LIST",
  "squad_layout_show_list": "Show every survivor here, in a list that scrolls",
- "squad_layout_show_slots": "Show the squad slots; click one to pick in a two-column window"
+ "squad_layout_show_slots": "Show the squad slots; click one to pick in a two-column window",
+ "raid_replay_button": "REPLAY",
+ "raid_replay_tooltip": "Watch this raid again",
+ "raid_replay_title": "RAID REPLAY",
+ "raid_replay_loading": "Loading the replay…",
+ "raid_replay_missing": "This replay isn't available.",
+ "raid_replay_play": "PLAY",
+ "raid_replay_pause": "PAUSE",
+ "raid_replay_versus": "%s attacked %s",
+ "raid_replay_ev_zombies": "%s zombies arrived"
 }

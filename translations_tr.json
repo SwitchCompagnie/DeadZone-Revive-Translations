@@ -11448,5 +11448,14 @@
  "favorite_schematic_unfavourite_list_this_schematic_in": "Favorilerden çıkar: bu şemayı her zamanki yerinde listeler",
  "squad_layout_list": "LİSTE",
  "squad_layout_show_list": "Tüm hayatta kalanları burada kaydırılabilir bir listede göster",
- "squad_layout_show_slots": "Ekip yuvalarını göster; iki sütunlu pencerede seçmek için birine tıkla"
+ "squad_layout_show_slots": "Ekip yuvalarını göster; iki sütunlu pencerede seçmek için birine tıkla",
+ "raid_replay_button": "TEKRAR",
+ "raid_replay_tooltip": "Bu baskını yeniden izle",
+ "raid_replay_title": "BASKIN TEKRARI",
+ "raid_replay_loading": "Tekrar yükleniyor…",
+ "raid_replay_missing": "Bu tekrar kullanılamıyor.",
+ "raid_replay_play": "OYNAT",
+ "raid_replay_pause": "DURAKLAT",
+ "raid_replay_versus": "%s, %s oyuncusuna saldırdı",
+ "raid_replay_ev_zombies": "%s zombi geldi"
 }

@@ -11448,5 +11448,14 @@
  "favorite_schematic_unfavourite_list_this_schematic_in": "Uit favorieten: dit schema op zijn gewone plek tonen",
  "squad_layout_list": "LIJST",
  "squad_layout_show_list": "Alle overlevenden hier tonen, in een schuifbare lijst",
- "squad_layout_show_slots": "De plaatsen van de ploeg tonen; klik er een aan om in een venster met twee kolommen te kiezen"
+ "squad_layout_show_slots": "De plaatsen van de ploeg tonen; klik er een aan om in een venster met twee kolommen te kiezen",
+ "raid_replay_button": "HERHALING",
+ "raid_replay_tooltip": "Deze overval opnieuw bekijken",
+ "raid_replay_title": "OVERVAL-HERHALING",
+ "raid_replay_loading": "Herhaling laden…",
+ "raid_replay_missing": "Deze herhaling is niet beschikbaar.",
+ "raid_replay_play": "AFSPELEN",
+ "raid_replay_pause": "PAUZE",
+ "raid_replay_versus": "%s viel %s aan",
+ "raid_replay_ev_zombies": "Er kwamen %s zombies"
 }

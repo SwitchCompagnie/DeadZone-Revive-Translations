@@ -11448,5 +11448,14 @@
  "favorite_schematic_unfavourite_list_this_schematic_in": "Quitar de favoritos: mostrar este esquema en su lugar habitual",
  "squad_layout_list": "LISTA",
  "squad_layout_show_list": "Mostrar aquí todos los supervivientes, en una lista desplazable",
- "squad_layout_show_slots": "Mostrar los puestos de la escuadra; pulsa uno para elegir en una ventana de dos columnas"
+ "squad_layout_show_slots": "Mostrar los puestos de la escuadra; pulsa uno para elegir en una ventana de dos columnas",
+ "raid_replay_button": "REPETICIÓN",
+ "raid_replay_tooltip": "Volver a ver esta incursión",
+ "raid_replay_title": "REPETICIÓN DE INCURSIÓN",
+ "raid_replay_loading": "Cargando la repetición…",
+ "raid_replay_missing": "Esta repetición no está disponible.",
+ "raid_replay_play": "REPRODUCIR",
+ "raid_replay_pause": "PAUSA",
+ "raid_replay_versus": "%s atacó a %s",
+ "raid_replay_ev_zombies": "Llegaron %s zombis"
 }

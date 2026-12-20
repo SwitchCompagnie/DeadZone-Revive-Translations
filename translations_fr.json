@@ -11448,5 +11448,14 @@
  "favorite_schematic_unfavourite_list_this_schematic_in": "Retirer des favoris : afficher ce schéma à sa place habituelle",
  "squad_layout_list": "LISTE",
  "squad_layout_show_list": "Afficher ici tous les survivants, dans une liste défilante",
- "squad_layout_show_slots": "Afficher les places de l'escouade ; cliquez sur l'une pour choisir dans une fenêtre à deux colonnes"
+ "squad_layout_show_slots": "Afficher les places de l'escouade ; cliquez sur l'une pour choisir dans une fenêtre à deux colonnes",
+ "raid_replay_button": "REVOIR",
+ "raid_replay_tooltip": "Revoir ce raid",
+ "raid_replay_title": "REDIFFUSION DU RAID",
+ "raid_replay_loading": "Chargement de la rediffusion…",
+ "raid_replay_missing": "Cette rediffusion n'est pas disponible.",
+ "raid_replay_play": "LECTURE",
+ "raid_replay_pause": "PAUSE",
+ "raid_replay_versus": "%s a attaqué %s",
+ "raid_replay_ev_zombies": "%s zombies sont arrivés"
 }

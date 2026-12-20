@@ -11448,5 +11448,14 @@
  "favorite_schematic_unfavourite_list_this_schematic_in": "Aus den Favoriten entfernen: dieses Schema an seinem üblichen Platz anzeigen",
  "squad_layout_list": "LISTE",
  "squad_layout_show_list": "Alle Überlebenden hier in einer scrollbaren Liste anzeigen",
- "squad_layout_show_slots": "Truppplätze anzeigen; auf einen klicken, um in einem zweispaltigen Fenster auszuwählen"
+ "squad_layout_show_slots": "Truppplätze anzeigen; auf einen klicken, um in einem zweispaltigen Fenster auszuwählen",
+ "raid_replay_button": "WIEDERHOLUNG",
+ "raid_replay_tooltip": "Diesen Überfall noch einmal ansehen",
+ "raid_replay_title": "ÜBERFALL-WIEDERHOLUNG",
+ "raid_replay_loading": "Wiederholung wird geladen…",
+ "raid_replay_missing": "Diese Wiederholung ist nicht verfügbar.",
+ "raid_replay_play": "ABSPIELEN",
+ "raid_replay_pause": "PAUSE",
+ "raid_replay_versus": "%s hat %s angegriffen",
+ "raid_replay_ev_zombies": "%s Zombies sind aufgetaucht"
 }
