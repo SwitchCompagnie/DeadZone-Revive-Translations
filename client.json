@@ -524,18 +524,5 @@
  "raid_replay_play": "PLAY",
  "raid_replay_pause": "PAUSE",
  "raid_replay_versus": "%s attacked %s",
- "raid_replay_ev_start": "The raid began",
- "raid_replay_ev_end": "The raid ended",
- "raid_replay_ev_bld_looted": "%s was looted",
- "raid_replay_ev_bld_destroyed": "%s was destroyed",
- "raid_replay_ev_trap_triggered": "%s went off",
- "raid_replay_ev_trap_disarmed": "%s was disarmed",
- "raid_replay_ev_attacker_down": "Attacker %s went down",
- "raid_replay_ev_defender_down": "Defender %s went down",
- "raid_replay_ev_flag": "%s stole the flag",
- "raid_replay_ev_explosive": "%s placed an explosive",
- "raid_replay_ev_grenade": "%s threw a grenade",
- "raid_replay_ev_time_up": "Time ran out",
- "raid_replay_ev_left": "The attackers left",
  "raid_replay_ev_zombies": "%s zombies arrived"
 }

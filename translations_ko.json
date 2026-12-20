@@ -11457,18 +11457,5 @@
  "raid_replay_play": "재생",
  "raid_replay_pause": "일시 정지",
  "raid_replay_versus": "%s님이 %s님을 공격했습니다",
- "raid_replay_ev_start": "습격이 시작되었습니다",
- "raid_replay_ev_end": "습격이 끝났습니다",
- "raid_replay_ev_bld_looted": "%s이(가) 약탈되었습니다",
- "raid_replay_ev_bld_destroyed": "%s이(가) 파괴되었습니다",
- "raid_replay_ev_trap_triggered": "%s이(가) 작동했습니다",
- "raid_replay_ev_trap_disarmed": "%s이(가) 해제되었습니다",
- "raid_replay_ev_attacker_down": "공격자 %s이(가) 쓰러졌습니다",
- "raid_replay_ev_defender_down": "방어자 %s이(가) 쓰러졌습니다",
- "raid_replay_ev_flag": "%s이(가) 깃발을 훔쳤습니다",
- "raid_replay_ev_explosive": "%s이(가) 폭발물을 설치했습니다",
- "raid_replay_ev_grenade": "%s이(가) 수류탄을 던졌습니다",
- "raid_replay_ev_time_up": "시간이 다 되었습니다",
- "raid_replay_ev_left": "공격자들이 떠났습니다",
  "raid_replay_ev_zombies": "좀비 %s마리가 나타났습니다"
 }

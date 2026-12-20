@@ -11457,18 +11457,5 @@
  "raid_replay_play": "REPRODUCIR",
  "raid_replay_pause": "PAUSA",
  "raid_replay_versus": "%s atacó a %s",
- "raid_replay_ev_start": "La incursión comenzó",
- "raid_replay_ev_end": "La incursión terminó",
- "raid_replay_ev_bld_looted": "%s fue saqueado",
- "raid_replay_ev_bld_destroyed": "%s fue destruido",
- "raid_replay_ev_trap_triggered": "%s se activó",
- "raid_replay_ev_trap_disarmed": "%s fue desactivada",
- "raid_replay_ev_attacker_down": "El atacante %s cayó",
- "raid_replay_ev_defender_down": "El defensor %s cayó",
- "raid_replay_ev_flag": "%s robó la bandera",
- "raid_replay_ev_explosive": "%s colocó un explosivo",
- "raid_replay_ev_grenade": "%s lanzó una granada",
- "raid_replay_ev_time_up": "Se acabó el tiempo",
- "raid_replay_ev_left": "Los atacantes se fueron",
  "raid_replay_ev_zombies": "Llegaron %s zombis"
 }

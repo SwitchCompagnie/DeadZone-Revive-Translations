@@ -11457,18 +11457,5 @@
  "raid_replay_play": "ΑΝΑΠΑΡΑΓΩΓΗ",
  "raid_replay_pause": "ΠΑΥΣΗ",
  "raid_replay_versus": "Ο/Η %s επιτέθηκε στον/στην %s",
- "raid_replay_ev_start": "Η επιδρομή ξεκίνησε",
- "raid_replay_ev_end": "Η επιδρομή τελείωσε",
- "raid_replay_ev_bld_looted": "Το %s λεηλατήθηκε",
- "raid_replay_ev_bld_destroyed": "Το %s καταστράφηκε",
- "raid_replay_ev_trap_triggered": "Η παγίδα %s ενεργοποιήθηκε",
- "raid_replay_ev_trap_disarmed": "Η παγίδα %s αφοπλίστηκε",
- "raid_replay_ev_attacker_down": "Ο επιτιθέμενος %s έπεσε",
- "raid_replay_ev_defender_down": "Ο αμυνόμενος %s έπεσε",
- "raid_replay_ev_flag": "Ο/Η %s έκλεψε τη σημαία",
- "raid_replay_ev_explosive": "Ο/Η %s τοποθέτησε εκρηκτικό",
- "raid_replay_ev_grenade": "Ο/Η %s πέταξε χειροβομβίδα",
- "raid_replay_ev_time_up": "Ο χρόνος τελείωσε",
- "raid_replay_ev_left": "Οι επιτιθέμενοι αποχώρησαν",
  "raid_replay_ev_zombies": "Έφτασαν %s ζόμπι"
 }

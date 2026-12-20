@@ -11457,18 +11457,5 @@
  "raid_replay_play": "ИГРАТЬ",
  "raid_replay_pause": "ПАУЗА",
  "raid_replay_versus": "%s напал(а) на %s",
- "raid_replay_ev_start": "Налёт начался",
- "raid_replay_ev_end": "Налёт закончился",
- "raid_replay_ev_bld_looted": "%s разграблено",
- "raid_replay_ev_bld_destroyed": "%s уничтожено",
- "raid_replay_ev_trap_triggered": "%s сработала",
- "raid_replay_ev_trap_disarmed": "%s обезврежена",
- "raid_replay_ev_attacker_down": "Нападающий %s пал",
- "raid_replay_ev_defender_down": "Защитник %s пал",
- "raid_replay_ev_flag": "%s украл(а) флаг",
- "raid_replay_ev_explosive": "%s установил(а) взрывчатку",
- "raid_replay_ev_grenade": "%s бросил(а) гранату",
- "raid_replay_ev_time_up": "Время вышло",
- "raid_replay_ev_left": "Нападающие ушли",
  "raid_replay_ev_zombies": "Пришло зомби: %s"
 }

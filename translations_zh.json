@@ -11457,18 +11457,5 @@
  "raid_replay_play": "播放",
  "raid_replay_pause": "暂停",
  "raid_replay_versus": "%s 袭击了 %s",
- "raid_replay_ev_start": "袭击开始",
- "raid_replay_ev_end": "袭击结束",
- "raid_replay_ev_bld_looted": "%s 被洗劫",
- "raid_replay_ev_bld_destroyed": "%s 被摧毁",
- "raid_replay_ev_trap_triggered": "%s 被触发",
- "raid_replay_ev_trap_disarmed": "%s 被拆除",
- "raid_replay_ev_attacker_down": "进攻方 %s 倒下了",
- "raid_replay_ev_defender_down": "防守方 %s 倒下了",
- "raid_replay_ev_flag": "%s 偷走了旗帜",
- "raid_replay_ev_explosive": "%s 放置了炸药",
- "raid_replay_ev_grenade": "%s 投掷了手榴弹",
- "raid_replay_ev_time_up": "时间到了",
- "raid_replay_ev_left": "进攻方撤离了",
  "raid_replay_ev_zombies": "来了 %s 只僵尸"
 }

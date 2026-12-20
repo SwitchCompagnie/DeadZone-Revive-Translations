@@ -11457,18 +11457,5 @@
  "raid_replay_play": "再生",
  "raid_replay_pause": "一時停止",
  "raid_replay_versus": "%sが%sを襲撃しました",
- "raid_replay_ev_start": "襲撃が始まりました",
- "raid_replay_ev_end": "襲撃が終わりました",
- "raid_replay_ev_bld_looted": "%sが略奪されました",
- "raid_replay_ev_bld_destroyed": "%sが破壊されました",
- "raid_replay_ev_trap_triggered": "%sが作動しました",
- "raid_replay_ev_trap_disarmed": "%sが解除されました",
- "raid_replay_ev_attacker_down": "攻撃側の%sが倒れました",
- "raid_replay_ev_defender_down": "防衛側の%sが倒れました",
- "raid_replay_ev_flag": "%sが旗を奪いました",
- "raid_replay_ev_explosive": "%sが爆発物を設置しました",
- "raid_replay_ev_grenade": "%sが手榴弾を投げました",
- "raid_replay_ev_time_up": "時間切れになりました",
- "raid_replay_ev_left": "攻撃側が撤退しました",
  "raid_replay_ev_zombies": "ゾンビが%s体現れました"
 }

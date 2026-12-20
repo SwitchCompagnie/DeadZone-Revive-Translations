@@ -11457,18 +11457,5 @@
  "raid_replay_play": "AFSPELEN",
  "raid_replay_pause": "PAUZE",
  "raid_replay_versus": "%s viel %s aan",
- "raid_replay_ev_start": "De overval begon",
- "raid_replay_ev_end": "De overval eindigde",
- "raid_replay_ev_bld_looted": "%s werd geplunderd",
- "raid_replay_ev_bld_destroyed": "%s werd vernietigd",
- "raid_replay_ev_trap_triggered": "%s ging af",
- "raid_replay_ev_trap_disarmed": "%s werd onschadelijk gemaakt",
- "raid_replay_ev_attacker_down": "Aanvaller %s ging neer",
- "raid_replay_ev_defender_down": "Verdediger %s ging neer",
- "raid_replay_ev_flag": "%s stal de vlag",
- "raid_replay_ev_explosive": "%s plaatste een explosief",
- "raid_replay_ev_grenade": "%s gooide een granaat",
- "raid_replay_ev_time_up": "De tijd is om",
- "raid_replay_ev_left": "De aanvallers vertrokken",
  "raid_replay_ev_zombies": "Er kwamen %s zombies"
 }

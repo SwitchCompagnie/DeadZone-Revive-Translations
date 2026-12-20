@@ -11457,18 +11457,5 @@
  "raid_replay_play": "OYNAT",
  "raid_replay_pause": "DURAKLAT",
  "raid_replay_versus": "%s, %s oyuncusuna saldırdı",
- "raid_replay_ev_start": "Baskın başladı",
- "raid_replay_ev_end": "Baskın bitti",
- "raid_replay_ev_bld_looted": "%s yağmalandı",
- "raid_replay_ev_bld_destroyed": "%s yok edildi",
- "raid_replay_ev_trap_triggered": "%s tetiklendi",
- "raid_replay_ev_trap_disarmed": "%s etkisiz hale getirildi",
- "raid_replay_ev_attacker_down": "Saldıran %s düştü",
- "raid_replay_ev_defender_down": "Savunan %s düştü",
- "raid_replay_ev_flag": "%s bayrağı çaldı",
- "raid_replay_ev_explosive": "%s patlayıcı yerleştirdi",
- "raid_replay_ev_grenade": "%s el bombası attı",
- "raid_replay_ev_time_up": "Süre doldu",
- "raid_replay_ev_left": "Saldıranlar ayrıldı",
  "raid_replay_ev_zombies": "%s zombi geldi"
 }

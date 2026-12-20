@@ -11457,18 +11457,5 @@
  "raid_replay_play": "ODTWÓRZ",
  "raid_replay_pause": "PAUZA",
  "raid_replay_versus": "%s zaatakował(a) %s",
- "raid_replay_ev_start": "Najazd się rozpoczął",
- "raid_replay_ev_end": "Najazd się zakończył",
- "raid_replay_ev_bld_looted": "%s został(o) splądrowane",
- "raid_replay_ev_bld_destroyed": "%s został(o) zniszczone",
- "raid_replay_ev_trap_triggered": "%s zadziałała",
- "raid_replay_ev_trap_disarmed": "%s została rozbrojona",
- "raid_replay_ev_attacker_down": "Atakujący %s padł",
- "raid_replay_ev_defender_down": "Obrońca %s padł",
- "raid_replay_ev_flag": "%s ukradł(a) flagę",
- "raid_replay_ev_explosive": "%s podłożył(a) ładunek wybuchowy",
- "raid_replay_ev_grenade": "%s rzucił(a) granat",
- "raid_replay_ev_time_up": "Czas się skończył",
- "raid_replay_ev_left": "Atakujący odeszli",
  "raid_replay_ev_zombies": "Przybyło zombie: %s"
 }
