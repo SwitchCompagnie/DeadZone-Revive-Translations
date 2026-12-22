@@ -11463,5 +11463,9 @@
  "options_renderer_restart": "Uruchom grę ponownie, aby użyć nowego renderera.",
  "injuries_treat_all_items": "Lecz wszystko przedmiotami",
  "injuries_treat_all_items_tip": "Leczy po kolei każdy uraz, na który masz zapasy, bez paliwa.",
- "crafting_upgrade_levels": "Poziomy"
+ "crafting_upgrade_levels": "Poziomy",
+ "favorites_first_label": "GÓRA",
+ "tooltip_favorites_first_on": "Najpierw ulubione: wł. Kliknij, aby sortować wszystko razem",
+ "tooltip_favorites_first_off": "Najpierw ulubione: wył. Kliknij, aby pokazać najpierw ulubione",
+ "options_acc_chattext": "ROZMIAR TEKSTU CZATU"
 }

@@ -11463,5 +11463,9 @@
  "options_renderer_restart": "Reinicia el juego para que se aplique el nuevo renderizador.",
  "injuries_treat_all_items": "Curar todo con objetos",
  "injuries_treat_all_items_tip": "Trata una tras otra todas las heridas para las que tienes suministros, sin combustible.",
- "crafting_upgrade_levels": "Niveles"
+ "crafting_upgrade_levels": "Niveles",
+ "favorites_first_label": "TOP",
+ "tooltip_favorites_first_on": "Favoritos primero: sí. Haz clic para ordenar todo junto",
+ "tooltip_favorites_first_off": "Favoritos primero: no. Haz clic para mostrar primero los favoritos",
+ "options_acc_chattext": "TAMAÑO DEL TEXTO DEL CHAT"
 }

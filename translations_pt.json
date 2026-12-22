@@ -11463,5 +11463,9 @@
  "options_renderer_restart": "Reinicia o jogo para aplicar o novo renderizador.",
  "injuries_treat_all_items": "Tratar tudo com itens",
  "injuries_treat_all_items_tip": "Trata, um a um, todos os ferimentos para os quais tens material, sem combustível.",
- "crafting_upgrade_levels": "Níveis"
+ "crafting_upgrade_levels": "Níveis",
+ "favorites_first_label": "TOPO",
+ "tooltip_favorites_first_on": "Favoritos primeiro: sim. Clique para ordenar tudo junto",
+ "tooltip_favorites_first_off": "Favoritos primeiro: não. Clique para mostrar os favoritos primeiro",
+ "options_acc_chattext": "TAMANHO DO TEXTO DO CHAT"
 }

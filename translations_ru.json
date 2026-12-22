@@ -11463,5 +11463,9 @@
  "options_renderer_restart": "Перезапустите игру, чтобы применить новый рендерер.",
  "injuries_treat_all_items": "Лечить всё предметами",
  "injuries_treat_all_items_tip": "Лечит по очереди все травмы, для которых у вас есть припасы, без топлива.",
- "crafting_upgrade_levels": "Уровни"
+ "crafting_upgrade_levels": "Уровни",
+ "favorites_first_label": "ТОП",
+ "tooltip_favorites_first_on": "Сначала избранное: вкл. Нажмите, чтобы сортировать всё вместе",
+ "tooltip_favorites_first_off": "Сначала избранное: выкл. Нажмите, чтобы показывать избранное первым",
+ "options_acc_chattext": "РАЗМЕР ТЕКСТА ЧАТА"
 }
