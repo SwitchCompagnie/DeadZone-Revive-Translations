@@ -11457,5 +11457,11 @@
  "raid_replay_play": "ABSPIELEN",
  "raid_replay_pause": "PAUSE",
  "raid_replay_versus": "%s hat %s angegriffen",
- "raid_replay_ev_zombies": "%s Zombies sind aufgetaucht"
+ "raid_replay_ev_zombies": "%s Zombies sind aufgetaucht",
+ "alliance_members_need_alliance": "Nur Spieler in einer Allianz können die Mitglieder einer Allianz sehen.",
+ "alliance_members_not_connected": "Der Allianz-Server ist nicht verbunden. Versuche es gleich noch einmal.",
+ "options_renderer_restart": "Starte das Spiel neu, damit der neue Renderer verwendet wird.",
+ "injuries_treat_all_items": "Alle mit Items heilen",
+ "injuries_treat_all_items_tip": "Behandelt nacheinander jede Verletzung, für die du die Vorräte hast, ohne Treibstoff.",
+ "crafting_upgrade_levels": "Stufen"
 }

@@ -11457,5 +11457,11 @@
  "raid_replay_play": "ODTWÓRZ",
  "raid_replay_pause": "PAUZA",
  "raid_replay_versus": "%s zaatakował(a) %s",
- "raid_replay_ev_zombies": "Przybyło zombie: %s"
+ "raid_replay_ev_zombies": "Przybyło zombie: %s",
+ "alliance_members_need_alliance": "Tylko gracze należący do sojuszu widzą członków sojuszu.",
+ "alliance_members_not_connected": "Serwer sojuszy nie jest połączony. Spróbuj ponownie za chwilę.",
+ "options_renderer_restart": "Uruchom grę ponownie, aby użyć nowego renderera.",
+ "injuries_treat_all_items": "Lecz wszystko przedmiotami",
+ "injuries_treat_all_items_tip": "Leczy po kolei każdy uraz, na który masz zapasy, bez paliwa.",
+ "crafting_upgrade_levels": "Poziomy"
 }

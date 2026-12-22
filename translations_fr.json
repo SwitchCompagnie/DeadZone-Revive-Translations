@@ -11457,5 +11457,11 @@
  "raid_replay_play": "LECTURE",
  "raid_replay_pause": "PAUSE",
  "raid_replay_versus": "%s a attaqué %s",
- "raid_replay_ev_zombies": "%s zombies sont arrivés"
+ "raid_replay_ev_zombies": "%s zombies sont arrivés",
+ "alliance_members_need_alliance": "Seuls les joueurs membres d'une alliance peuvent voir les membres d'une alliance.",
+ "alliance_members_not_connected": "Le serveur d'alliance n'est pas connecté. Réessayez dans un instant.",
+ "options_renderer_restart": "Redémarrez le jeu pour appliquer le nouveau moteur de rendu.",
+ "injuries_treat_all_items": "Tout soigner avec objets",
+ "injuries_treat_all_items_tip": "Soigne l'une après l'autre toutes les blessures pour lesquelles vous avez le matériel, sans carburant.",
+ "crafting_upgrade_levels": "Niveaux"
 }

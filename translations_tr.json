@@ -11457,5 +11457,11 @@
  "raid_replay_play": "OYNAT",
  "raid_replay_pause": "DURAKLAT",
  "raid_replay_versus": "%s, %s oyuncusuna saldırdı",
- "raid_replay_ev_zombies": "%s zombi geldi"
+ "raid_replay_ev_zombies": "%s zombi geldi",
+ "alliance_members_need_alliance": "Bir ittifakın üyelerini yalnızca bir ittifaktaki oyuncular görebilir.",
+ "alliance_members_not_connected": "İttifak sunucusuna bağlı değil. Birazdan tekrar dene.",
+ "options_renderer_restart": "Yeni görüntü işleyicinin etkili olması için oyunu yeniden başlat.",
+ "injuries_treat_all_items": "Hepsini eşyayla tedavi et",
+ "injuries_treat_all_items_tip": "Malzemesi sende olan tüm yaralanmaları yakıt harcamadan sırayla tedavi eder.",
+ "crafting_upgrade_levels": "Seviye"
 }
