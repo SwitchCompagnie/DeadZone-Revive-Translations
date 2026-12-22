@@ -11463,5 +11463,9 @@
  "options_renderer_restart": "Start het spel opnieuw om de nieuwe renderer te gebruiken.",
  "injuries_treat_all_items": "Alles behandelen met items",
  "injuries_treat_all_items_tip": "Behandelt een voor een elke verwonding waarvoor je de voorraden hebt, zonder brandstof.",
- "crafting_upgrade_levels": "Niveaus"
+ "crafting_upgrade_levels": "Niveaus",
+ "favorites_first_label": "TOP",
+ "tooltip_favorites_first_on": "Favorieten eerst: aan. Klik om alles samen te sorteren",
+ "tooltip_favorites_first_off": "Favorieten eerst: uit. Klik om favorieten eerst te tonen",
+ "options_acc_chattext": "TEKSTGROOTTE CHAT"
 }

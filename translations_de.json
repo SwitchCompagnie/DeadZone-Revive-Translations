@@ -11463,5 +11463,9 @@
  "options_renderer_restart": "Starte das Spiel neu, damit der neue Renderer verwendet wird.",
  "injuries_treat_all_items": "Alle mit Items heilen",
  "injuries_treat_all_items_tip": "Behandelt nacheinander jede Verletzung, für die du die Vorräte hast, ohne Treibstoff.",
- "crafting_upgrade_levels": "Stufen"
+ "crafting_upgrade_levels": "Stufen",
+ "favorites_first_label": "OBEN",
+ "tooltip_favorites_first_on": "Favoriten zuerst: an. Klicke, um alles zusammen zu sortieren",
+ "tooltip_favorites_first_off": "Favoriten zuerst: aus. Klicke, um Favoriten zuerst anzuzeigen",
+ "options_acc_chattext": "CHAT-TEXTGRÖSSE"
 }

@@ -26,7 +26,11 @@
   "options_renderer_restart",
   "injuries_treat_all_items",
   "injuries_treat_all_items_tip",
-  "crafting_upgrade_levels"
+  "crafting_upgrade_levels",
+  "favorites_first_label",
+  "tooltip_favorites_first_on",
+  "tooltip_favorites_first_off",
+  "options_acc_chattext"
  ],
  "el": [
   "crafting_pick_ok",
@@ -55,7 +59,11 @@
   "options_renderer_restart",
   "injuries_treat_all_items",
   "injuries_treat_all_items_tip",
-  "crafting_upgrade_levels"
+  "crafting_upgrade_levels",
+  "favorites_first_label",
+  "tooltip_favorites_first_on",
+  "tooltip_favorites_first_off",
+  "options_acc_chattext"
  ],
  "es": [
   "crafting_pick_ok",
@@ -84,7 +92,11 @@
   "options_renderer_restart",
   "injuries_treat_all_items",
   "injuries_treat_all_items_tip",
-  "crafting_upgrade_levels"
+  "crafting_upgrade_levels",
+  "favorites_first_label",
+  "tooltip_favorites_first_on",
+  "tooltip_favorites_first_off",
+  "options_acc_chattext"
  ],
  "fr": [
   "crafting_pick_ok",
@@ -113,7 +125,11 @@
   "options_renderer_restart",
   "injuries_treat_all_items",
   "injuries_treat_all_items_tip",
-  "crafting_upgrade_levels"
+  "crafting_upgrade_levels",
+  "favorites_first_label",
+  "tooltip_favorites_first_on",
+  "tooltip_favorites_first_off",
+  "options_acc_chattext"
  ],
  "it": [
   "crafting_pick_ok",
@@ -142,7 +158,11 @@
   "options_renderer_restart",
   "injuries_treat_all_items",
   "injuries_treat_all_items_tip",
-  "crafting_upgrade_levels"
+  "crafting_upgrade_levels",
+  "favorites_first_label",
+  "tooltip_favorites_first_on",
+  "tooltip_favorites_first_off",
+  "options_acc_chattext"
  ],
  "ja": [
   "crafting_pick_ok",
@@ -171,7 +191,11 @@
   "options_renderer_restart",
   "injuries_treat_all_items",
   "injuries_treat_all_items_tip",
-  "crafting_upgrade_levels"
+  "crafting_upgrade_levels",
+  "favorites_first_label",
+  "tooltip_favorites_first_on",
+  "tooltip_favorites_first_off",
+  "options_acc_chattext"
  ],
  "ko": [
   "crafting_pick_ok",
@@ -200,7 +224,11 @@
   "options_renderer_restart",
   "injuries_treat_all_items",
   "injuries_treat_all_items_tip",
-  "crafting_upgrade_levels"
+  "crafting_upgrade_levels",
+  "favorites_first_label",
+  "tooltip_favorites_first_on",
+  "tooltip_favorites_first_off",
+  "options_acc_chattext"
  ],
  "nl": [
   "crafting_pick_ok",
@@ -229,7 +257,11 @@
   "options_renderer_restart",
   "injuries_treat_all_items",
   "injuries_treat_all_items_tip",
-  "crafting_upgrade_levels"
+  "crafting_upgrade_levels",
+  "favorites_first_label",
+  "tooltip_favorites_first_on",
+  "tooltip_favorites_first_off",
+  "options_acc_chattext"
  ],
  "pl": [
   "crafting_pick_ok",
@@ -258,7 +290,11 @@
   "options_renderer_restart",
   "injuries_treat_all_items",
   "injuries_treat_all_items_tip",
-  "crafting_upgrade_levels"
+  "crafting_upgrade_levels",
+  "favorites_first_label",
+  "tooltip_favorites_first_on",
+  "tooltip_favorites_first_off",
+  "options_acc_chattext"
  ],
  "pt": [
   "crafting_pick_ok",
@@ -287,7 +323,11 @@
   "options_renderer_restart",
   "injuries_treat_all_items",
   "injuries_treat_all_items_tip",
-  "crafting_upgrade_levels"
+  "crafting_upgrade_levels",
+  "favorites_first_label",
+  "tooltip_favorites_first_on",
+  "tooltip_favorites_first_off",
+  "options_acc_chattext"
  ],
  "ru": [
   "crafting_pick_ok",
@@ -316,7 +356,11 @@
   "options_renderer_restart",
   "injuries_treat_all_items",
   "injuries_treat_all_items_tip",
-  "crafting_upgrade_levels"
+  "crafting_upgrade_levels",
+  "favorites_first_label",
+  "tooltip_favorites_first_on",
+  "tooltip_favorites_first_off",
+  "options_acc_chattext"
  ],
  "tr": [
   "crafting_pick_ok",
@@ -345,7 +389,11 @@
   "options_renderer_restart",
   "injuries_treat_all_items",
   "injuries_treat_all_items_tip",
-  "crafting_upgrade_levels"
+  "crafting_upgrade_levels",
+  "favorites_first_label",
+  "tooltip_favorites_first_on",
+  "tooltip_favorites_first_off",
+  "options_acc_chattext"
  ],
  "zh": [
   "crafting_pick_ok",
@@ -374,6 +422,10 @@
   "options_renderer_restart",
   "injuries_treat_all_items",
   "injuries_treat_all_items_tip",
-  "crafting_upgrade_levels"
+  "crafting_upgrade_levels",
+  "favorites_first_label",
+  "tooltip_favorites_first_on",
+  "tooltip_favorites_first_off",
+  "options_acc_chattext"
  ]
 }

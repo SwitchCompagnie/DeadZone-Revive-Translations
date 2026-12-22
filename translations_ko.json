@@ -11463,5 +11463,9 @@
  "options_renderer_restart": "새 렌더러를 적용하려면 게임을 다시 시작하세요.",
  "injuries_treat_all_items": "아이템으로 모두 치료",
  "injuries_treat_all_items_tip": "필요한 물품이 있는 모든 부상을 연료 없이 차례로 치료합니다.",
- "crafting_upgrade_levels": "레벨 수"
+ "crafting_upgrade_levels": "레벨 수",
+ "favorites_first_label": "상단",
+ "tooltip_favorites_first_on": "즐겨찾기 먼저: 켜짐. 클릭하면 모두 함께 정렬합니다",
+ "tooltip_favorites_first_off": "즐겨찾기 먼저: 꺼짐. 클릭하면 즐겨찾기를 먼저 표시합니다",
+ "options_acc_chattext": "채팅 글자 크기"
 }

@@ -11463,5 +11463,9 @@
  "options_renderer_restart": "Yeni görüntü işleyicinin etkili olması için oyunu yeniden başlat.",
  "injuries_treat_all_items": "Hepsini eşyayla tedavi et",
  "injuries_treat_all_items_tip": "Malzemesi sende olan tüm yaralanmaları yakıt harcamadan sırayla tedavi eder.",
- "crafting_upgrade_levels": "Seviye"
+ "crafting_upgrade_levels": "Seviye",
+ "favorites_first_label": "ÜST",
+ "tooltip_favorites_first_on": "Önce favoriler: açık. Hepsini birlikte sıralamak için tıkla",
+ "tooltip_favorites_first_off": "Önce favoriler: kapalı. Favorileri önce göstermek için tıkla",
+ "options_acc_chattext": "SOHBET YAZI BOYUTU"
 }

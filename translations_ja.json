@@ -11463,5 +11463,9 @@
  "options_renderer_restart": "新しいレンダラーはゲームの再起動後に有効になります。",
  "injuries_treat_all_items": "アイテムで全て治療",
  "injuries_treat_all_items_tip": "必要な物資がある負傷を、燃料を使わずに順番に治療します。",
- "crafting_upgrade_levels": "レベル数"
+ "crafting_upgrade_levels": "レベル数",
+ "favorites_first_label": "優先",
+ "tooltip_favorites_first_on": "お気に入りを先頭に：オン。クリックするとすべてまとめて並べ替えます",
+ "tooltip_favorites_first_off": "お気に入りを先頭に：オフ。クリックするとお気に入りを先頭に表示します",
+ "options_acc_chattext": "チャットの文字サイズ"
 }

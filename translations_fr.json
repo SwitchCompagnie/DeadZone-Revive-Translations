@@ -11463,5 +11463,9 @@
  "options_renderer_restart": "Redémarrez le jeu pour appliquer le nouveau moteur de rendu.",
  "injuries_treat_all_items": "Tout soigner avec objets",
  "injuries_treat_all_items_tip": "Soigne l'une après l'autre toutes les blessures pour lesquelles vous avez le matériel, sans carburant.",
- "crafting_upgrade_levels": "Niveaux"
+ "crafting_upgrade_levels": "Niveaux",
+ "favorites_first_label": "HAUT",
+ "tooltip_favorites_first_on": "Favoris en premier : oui. Cliquez pour tout trier ensemble",
+ "tooltip_favorites_first_off": "Favoris en premier : non. Cliquez pour afficher les favoris en premier",
+ "options_acc_chattext": "TAILLE DU TEXTE DU CHAT"
 }

@@ -530,5 +530,9 @@
  "options_renderer_restart": "Restart the game for the new renderer to take effect.",
  "injuries_treat_all_items": "Treat all with items",
  "injuries_treat_all_items_tip": "Treats every injury you hold the supplies for, one after another, without fuel.",
- "crafting_upgrade_levels": "Levels"
+ "crafting_upgrade_levels": "Levels",
+ "favorites_first_label": "TOP",
+ "tooltip_favorites_first_on": "Favourites first: on. Click to sort everything together",
+ "tooltip_favorites_first_off": "Favourites first: off. Click to list favourites first",
+ "options_acc_chattext": "CHAT TEXT SIZE"
 }
