@@ -11457,5 +11457,11 @@
  "raid_replay_play": "播放",
  "raid_replay_pause": "暂停",
  "raid_replay_versus": "%s 袭击了 %s",
- "raid_replay_ev_zombies": "来了 %s 只僵尸"
+ "raid_replay_ev_zombies": "来了 %s 只僵尸",
+ "alliance_members_need_alliance": "只有加入联盟的玩家才能查看联盟成员。",
+ "alliance_members_not_connected": "联盟服务器未连接，请稍后再试。",
+ "options_renderer_restart": "重新启动游戏后，新的渲染器才会生效。",
+ "injuries_treat_all_items": "用物品治疗全部",
+ "injuries_treat_all_items_tip": "依次治疗所有你拥有所需物资的伤势，不消耗燃油。",
+ "crafting_upgrade_levels": "等级数"
 }

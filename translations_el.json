@@ -11457,5 +11457,11 @@
  "raid_replay_play": "ΑΝΑΠΑΡΑΓΩΓΗ",
  "raid_replay_pause": "ΠΑΥΣΗ",
  "raid_replay_versus": "Ο/Η %s επιτέθηκε στον/στην %s",
- "raid_replay_ev_zombies": "Έφτασαν %s ζόμπι"
+ "raid_replay_ev_zombies": "Έφτασαν %s ζόμπι",
+ "alliance_members_need_alliance": "Μόνο παίκτες που ανήκουν σε συμμαχία βλέπουν τα μέλη μιας συμμαχίας.",
+ "alliance_members_not_connected": "Ο διακομιστής συμμαχιών δεν είναι συνδεδεμένος. Δοκιμάστε ξανά σε λίγο.",
+ "options_renderer_restart": "Επανεκκινήστε το παιχνίδι για να ισχύσει ο νέος renderer.",
+ "injuries_treat_all_items": "Θεραπεία όλων με αντικείμενα",
+ "injuries_treat_all_items_tip": "Θεραπεύει έναν έναν όλους τους τραυματισμούς για τους οποίους έχετε εφόδια, χωρίς καύσιμα.",
+ "crafting_upgrade_levels": "Επίπεδα"
 }

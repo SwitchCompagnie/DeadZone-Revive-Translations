@@ -11457,5 +11457,11 @@
  "raid_replay_play": "RIPRODUCI",
  "raid_replay_pause": "PAUSA",
  "raid_replay_versus": "%s ha attaccato %s",
- "raid_replay_ev_zombies": "Sono arrivati %s zombie"
+ "raid_replay_ev_zombies": "Sono arrivati %s zombie",
+ "alliance_members_need_alliance": "Solo i giocatori di un'alleanza possono vedere i membri di un'alleanza.",
+ "alliance_members_not_connected": "Il server delle alleanze non è connesso. Riprova tra un momento.",
+ "options_renderer_restart": "Riavvia il gioco per applicare il nuovo renderer.",
+ "injuries_treat_all_items": "Cura tutto con oggetti",
+ "injuries_treat_all_items_tip": "Cura una dopo l'altra tutte le ferite per cui hai le scorte, senza carburante.",
+ "crafting_upgrade_levels": "Livelli"
 }

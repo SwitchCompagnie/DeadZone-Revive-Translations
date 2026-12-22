@@ -524,5 +524,11 @@
  "raid_replay_play": "PLAY",
  "raid_replay_pause": "PAUSE",
  "raid_replay_versus": "%s attacked %s",
- "raid_replay_ev_zombies": "%s zombies arrived"
+ "raid_replay_ev_zombies": "%s zombies arrived",
+ "alliance_members_need_alliance": "Only players in an alliance can see an alliance's members.",
+ "alliance_members_not_connected": "The alliance server isn't connected. Try again in a moment.",
+ "options_renderer_restart": "Restart the game for the new renderer to take effect.",
+ "injuries_treat_all_items": "Treat all with items",
+ "injuries_treat_all_items_tip": "Treats every injury you hold the supplies for, one after another, without fuel.",
+ "crafting_upgrade_levels": "Levels"
 }

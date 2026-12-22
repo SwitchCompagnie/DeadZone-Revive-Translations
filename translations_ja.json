@@ -11457,5 +11457,11 @@
  "raid_replay_play": "再生",
  "raid_replay_pause": "一時停止",
  "raid_replay_versus": "%sが%sを襲撃しました",
- "raid_replay_ev_zombies": "ゾンビが%s体現れました"
+ "raid_replay_ev_zombies": "ゾンビが%s体現れました",
+ "alliance_members_need_alliance": "同盟のメンバーを見られるのは、同盟に加入しているプレイヤーだけです。",
+ "alliance_members_not_connected": "同盟サーバーに接続されていません。しばらくしてからもう一度お試しください。",
+ "options_renderer_restart": "新しいレンダラーはゲームの再起動後に有効になります。",
+ "injuries_treat_all_items": "アイテムで全て治療",
+ "injuries_treat_all_items_tip": "必要な物資がある負傷を、燃料を使わずに順番に治療します。",
+ "crafting_upgrade_levels": "レベル数"
 }

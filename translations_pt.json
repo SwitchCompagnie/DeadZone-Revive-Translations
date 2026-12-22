@@ -11457,5 +11457,11 @@
  "raid_replay_play": "REPRODUZIR",
  "raid_replay_pause": "PAUSAR",
  "raid_replay_versus": "%s atacou %s",
- "raid_replay_ev_zombies": "Chegaram %s zumbis"
+ "raid_replay_ev_zombies": "Chegaram %s zumbis",
+ "alliance_members_need_alliance": "Só jogadores de uma aliança podem ver os membros de uma aliança.",
+ "alliance_members_not_connected": "O servidor de alianças não está ligado. Tenta de novo daqui a pouco.",
+ "options_renderer_restart": "Reinicia o jogo para aplicar o novo renderizador.",
+ "injuries_treat_all_items": "Tratar tudo com itens",
+ "injuries_treat_all_items_tip": "Trata, um a um, todos os ferimentos para os quais tens material, sem combustível.",
+ "crafting_upgrade_levels": "Níveis"
 }

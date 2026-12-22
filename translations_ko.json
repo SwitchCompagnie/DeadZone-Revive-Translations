@@ -11457,5 +11457,11 @@
  "raid_replay_play": "재생",
  "raid_replay_pause": "일시 정지",
  "raid_replay_versus": "%s님이 %s님을 공격했습니다",
- "raid_replay_ev_zombies": "좀비 %s마리가 나타났습니다"
+ "raid_replay_ev_zombies": "좀비 %s마리가 나타났습니다",
+ "alliance_members_need_alliance": "연맹에 가입한 플레이어만 연맹의 멤버를 볼 수 있습니다.",
+ "alliance_members_not_connected": "연맹 서버에 연결되어 있지 않습니다. 잠시 후 다시 시도하세요.",
+ "options_renderer_restart": "새 렌더러를 적용하려면 게임을 다시 시작하세요.",
+ "injuries_treat_all_items": "아이템으로 모두 치료",
+ "injuries_treat_all_items_tip": "필요한 물품이 있는 모든 부상을 연료 없이 차례로 치료합니다.",
+ "crafting_upgrade_levels": "레벨 수"
 }

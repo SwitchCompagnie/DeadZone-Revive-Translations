@@ -11457,5 +11457,11 @@
  "raid_replay_play": "ИГРАТЬ",
  "raid_replay_pause": "ПАУЗА",
  "raid_replay_versus": "%s напал(а) на %s",
- "raid_replay_ev_zombies": "Пришло зомби: %s"
+ "raid_replay_ev_zombies": "Пришло зомби: %s",
+ "alliance_members_need_alliance": "Только игроки, состоящие в альянсе, видят участников альянсов.",
+ "alliance_members_not_connected": "Нет связи с сервером альянсов. Попробуйте ещё раз чуть позже.",
+ "options_renderer_restart": "Перезапустите игру, чтобы применить новый рендерер.",
+ "injuries_treat_all_items": "Лечить всё предметами",
+ "injuries_treat_all_items_tip": "Лечит по очереди все травмы, для которых у вас есть припасы, без топлива.",
+ "crafting_upgrade_levels": "Уровни"
 }

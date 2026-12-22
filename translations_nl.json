@@ -11457,5 +11457,11 @@
  "raid_replay_play": "AFSPELEN",
  "raid_replay_pause": "PAUZE",
  "raid_replay_versus": "%s viel %s aan",
- "raid_replay_ev_zombies": "Er kwamen %s zombies"
+ "raid_replay_ev_zombies": "Er kwamen %s zombies",
+ "alliance_members_need_alliance": "Alleen spelers in een alliantie kunnen de leden van een alliantie zien.",
+ "alliance_members_not_connected": "De alliantieserver is niet verbonden. Probeer het zo opnieuw.",
+ "options_renderer_restart": "Start het spel opnieuw om de nieuwe renderer te gebruiken.",
+ "injuries_treat_all_items": "Alles behandelen met items",
+ "injuries_treat_all_items_tip": "Behandelt een voor een elke verwonding waarvoor je de voorraden hebt, zonder brandstof.",
+ "crafting_upgrade_levels": "Niveaus"
 }

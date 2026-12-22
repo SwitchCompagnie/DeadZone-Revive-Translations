@@ -20,7 +20,13 @@
   "raid_replay_play",
   "raid_replay_pause",
   "raid_replay_versus",
-  "raid_replay_ev_zombies"
+  "raid_replay_ev_zombies",
+  "alliance_members_need_alliance",
+  "alliance_members_not_connected",
+  "options_renderer_restart",
+  "injuries_treat_all_items",
+  "injuries_treat_all_items_tip",
+  "crafting_upgrade_levels"
  ],
  "el": [
   "crafting_pick_ok",
@@ -43,7 +49,13 @@
   "raid_replay_play",
   "raid_replay_pause",
   "raid_replay_versus",
-  "raid_replay_ev_zombies"
+  "raid_replay_ev_zombies",
+  "alliance_members_need_alliance",
+  "alliance_members_not_connected",
+  "options_renderer_restart",
+  "injuries_treat_all_items",
+  "injuries_treat_all_items_tip",
+  "crafting_upgrade_levels"
  ],
  "es": [
   "crafting_pick_ok",
@@ -66,7 +78,13 @@
   "raid_replay_play",
   "raid_replay_pause",
   "raid_replay_versus",
-  "raid_replay_ev_zombies"
+  "raid_replay_ev_zombies",
+  "alliance_members_need_alliance",
+  "alliance_members_not_connected",
+  "options_renderer_restart",
+  "injuries_treat_all_items",
+  "injuries_treat_all_items_tip",
+  "crafting_upgrade_levels"
  ],
  "fr": [
   "crafting_pick_ok",
@@ -89,7 +107,13 @@
   "raid_replay_play",
   "raid_replay_pause",
   "raid_replay_versus",
-  "raid_replay_ev_zombies"
+  "raid_replay_ev_zombies",
+  "alliance_members_need_alliance",
+  "alliance_members_not_connected",
+  "options_renderer_restart",
+  "injuries_treat_all_items",
+  "injuries_treat_all_items_tip",
+  "crafting_upgrade_levels"
  ],
  "it": [
   "crafting_pick_ok",
@@ -112,7 +136,13 @@
   "raid_replay_play",
   "raid_replay_pause",
   "raid_replay_versus",
-  "raid_replay_ev_zombies"
+  "raid_replay_ev_zombies",
+  "alliance_members_need_alliance",
+  "alliance_members_not_connected",
+  "options_renderer_restart",
+  "injuries_treat_all_items",
+  "injuries_treat_all_items_tip",
+  "crafting_upgrade_levels"
  ],
  "ja": [
   "crafting_pick_ok",
@@ -135,7 +165,13 @@
   "raid_replay_play",
   "raid_replay_pause",
   "raid_replay_versus",
-  "raid_replay_ev_zombies"
+  "raid_replay_ev_zombies",
+  "alliance_members_need_alliance",
+  "alliance_members_not_connected",
+  "options_renderer_restart",
+  "injuries_treat_all_items",
+  "injuries_treat_all_items_tip",
+  "crafting_upgrade_levels"
  ],
  "ko": [
   "crafting_pick_ok",
@@ -158,7 +194,13 @@
   "raid_replay_play",
   "raid_replay_pause",
   "raid_replay_versus",
-  "raid_replay_ev_zombies"
+  "raid_replay_ev_zombies",
+  "alliance_members_need_alliance",
+  "alliance_members_not_connected",
+  "options_renderer_restart",
+  "injuries_treat_all_items",
+  "injuries_treat_all_items_tip",
+  "crafting_upgrade_levels"
  ],
  "nl": [
   "crafting_pick_ok",
@@ -181,7 +223,13 @@
   "raid_replay_play",
   "raid_replay_pause",
   "raid_replay_versus",
-  "raid_replay_ev_zombies"
+  "raid_replay_ev_zombies",
+  "alliance_members_need_alliance",
+  "alliance_members_not_connected",
+  "options_renderer_restart",
+  "injuries_treat_all_items",
+  "injuries_treat_all_items_tip",
+  "crafting_upgrade_levels"
  ],
  "pl": [
   "crafting_pick_ok",
@@ -204,7 +252,13 @@
   "raid_replay_play",
   "raid_replay_pause",
   "raid_replay_versus",
-  "raid_replay_ev_zombies"
+  "raid_replay_ev_zombies",
+  "alliance_members_need_alliance",
+  "alliance_members_not_connected",
+  "options_renderer_restart",
+  "injuries_treat_all_items",
+  "injuries_treat_all_items_tip",
+  "crafting_upgrade_levels"
  ],
  "pt": [
   "crafting_pick_ok",
@@ -227,7 +281,13 @@
   "raid_replay_play",
   "raid_replay_pause",
   "raid_replay_versus",
-  "raid_replay_ev_zombies"
+  "raid_replay_ev_zombies",
+  "alliance_members_need_alliance",
+  "alliance_members_not_connected",
+  "options_renderer_restart",
+  "injuries_treat_all_items",
+  "injuries_treat_all_items_tip",
+  "crafting_upgrade_levels"
  ],
  "ru": [
   "crafting_pick_ok",
@@ -250,7 +310,13 @@
   "raid_replay_play",
   "raid_replay_pause",
   "raid_replay_versus",
-  "raid_replay_ev_zombies"
+  "raid_replay_ev_zombies",
+  "alliance_members_need_alliance",
+  "alliance_members_not_connected",
+  "options_renderer_restart",
+  "injuries_treat_all_items",
+  "injuries_treat_all_items_tip",
+  "crafting_upgrade_levels"
  ],
  "tr": [
   "crafting_pick_ok",
@@ -273,7 +339,13 @@
   "raid_replay_play",
   "raid_replay_pause",
   "raid_replay_versus",
-  "raid_replay_ev_zombies"
+  "raid_replay_ev_zombies",
+  "alliance_members_need_alliance",
+  "alliance_members_not_connected",
+  "options_renderer_restart",
+  "injuries_treat_all_items",
+  "injuries_treat_all_items_tip",
+  "crafting_upgrade_levels"
  ],
  "zh": [
   "crafting_pick_ok",
@@ -296,6 +368,12 @@
   "raid_replay_play",
   "raid_replay_pause",
   "raid_replay_versus",
-  "raid_replay_ev_zombies"
+  "raid_replay_ev_zombies",
+  "alliance_members_need_alliance",
+  "alliance_members_not_connected",
+  "options_renderer_restart",
+  "injuries_treat_all_items",
+  "injuries_treat_all_items_tip",
+  "crafting_upgrade_levels"
  ]
 }
