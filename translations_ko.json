@@ -11467,5 +11467,9 @@
  "favorites_first_label": "상단",
  "tooltip_favorites_first_on": "즐겨찾기 먼저: 켜짐. 클릭하면 모두 함께 정렬합니다",
  "tooltip_favorites_first_off": "즐겨찾기 먼저: 꺼짐. 클릭하면 즐겨찾기를 먼저 표시합니다",
- "options_acc_chattext": "채팅 글자 크기"
+ "options_acc_chattext": "채팅 글자 크기",
+ "book_refused_title": "책이 변경되지 않음",
+ "book_refused_raid": "최근 24시간 이내에 다른 플레이어를 습격했습니다. %s 재장착까지 남은 시간: %s",
+ "book_refused_cooldown": "%s: 재사용 대기 중입니다. 재장착까지 남은 시간: %s",
+ "book_refused_other": "서버가 이 변경을 받아들이지 않았습니다. 책은 그대로입니다."
 }

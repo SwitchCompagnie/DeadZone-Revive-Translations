@@ -11467,5 +11467,9 @@
  "favorites_first_label": "HAUT",
  "tooltip_favorites_first_on": "Favoris en premier : oui. Cliquez pour tout trier ensemble",
  "tooltip_favorites_first_off": "Favoris en premier : non. Cliquez pour afficher les favoris en premier",
- "options_acc_chattext": "TAILLE DU TEXTE DU CHAT"
+ "options_acc_chattext": "TAILLE DU TEXTE DU CHAT",
+ "book_refused_title": "Livre non modifié",
+ "book_refused_raid": "Vous avez attaqué un autre joueur au cours des dernières 24 heures. %s pourra être équipé à nouveau dans %s.",
+ "book_refused_cooldown": "%s est en recharge. Il pourra être équipé à nouveau dans %s.",
+ "book_refused_other": "Le serveur n'a pas accepté ce changement. Vos livres sont restés tels quels."
 }

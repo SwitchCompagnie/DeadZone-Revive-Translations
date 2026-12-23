@@ -11467,5 +11467,9 @@
  "favorites_first_label": "TOP",
  "tooltip_favorites_first_on": "Favorieten eerst: aan. Klik om alles samen te sorteren",
  "tooltip_favorites_first_off": "Favorieten eerst: uit. Klik om favorieten eerst te tonen",
- "options_acc_chattext": "TEKSTGROOTTE CHAT"
+ "options_acc_chattext": "TEKSTGROOTTE CHAT",
+ "book_refused_title": "Boek niet gewijzigd",
+ "book_refused_raid": "Je hebt in de afgelopen 24 uur een andere speler overvallen. %s kan weer worden uitgerust over %s.",
+ "book_refused_cooldown": "%s heeft nog afkoeltijd. Kan weer worden uitgerust over %s.",
+ "book_refused_other": "De server heeft deze wijziging niet geaccepteerd. Je boeken zijn ongewijzigd."
 }

@@ -11467,5 +11467,9 @@
  "favorites_first_label": "OBEN",
  "tooltip_favorites_first_on": "Favoriten zuerst: an. Klicke, um alles zusammen zu sortieren",
  "tooltip_favorites_first_off": "Favoriten zuerst: aus. Klicke, um Favoriten zuerst anzuzeigen",
- "options_acc_chattext": "CHAT-TEXTGRÖSSE"
+ "options_acc_chattext": "CHAT-TEXTGRÖSSE",
+ "book_refused_title": "Buch nicht geändert",
+ "book_refused_raid": "Du hast in den letzten 24 Stunden einen anderen Spieler geraidet. %s kann wieder ausgerüstet werden in: %s.",
+ "book_refused_cooldown": "%s hat noch Abklingzeit. Kann wieder ausgerüstet werden in: %s.",
+ "book_refused_other": "Der Server hat diese Änderung nicht angenommen. Deine Bücher sind unverändert."
 }

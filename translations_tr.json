@@ -11467,5 +11467,9 @@
  "favorites_first_label": "ÜST",
  "tooltip_favorites_first_on": "Önce favoriler: açık. Hepsini birlikte sıralamak için tıkla",
  "tooltip_favorites_first_off": "Önce favoriler: kapalı. Favorileri önce göstermek için tıkla",
- "options_acc_chattext": "SOHBET YAZI BOYUTU"
+ "options_acc_chattext": "SOHBET YAZI BOYUTU",
+ "book_refused_title": "Kitap değiştirilmedi",
+ "book_refused_raid": "Son 24 saat içinde başka bir oyuncuya baskın yaptın. %s şu süre sonra yeniden kuşanılabilir: %s.",
+ "book_refused_cooldown": "%s bekleme süresinde. Şu süre sonra yeniden kuşanılabilir: %s.",
+ "book_refused_other": "Sunucu bu değişikliği kabul etmedi. Kitapların olduğu gibi kaldı."
 }

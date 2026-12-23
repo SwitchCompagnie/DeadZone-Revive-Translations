@@ -30,7 +30,11 @@
   "favorites_first_label",
   "tooltip_favorites_first_on",
   "tooltip_favorites_first_off",
-  "options_acc_chattext"
+  "options_acc_chattext",
+  "book_refused_title",
+  "book_refused_raid",
+  "book_refused_cooldown",
+  "book_refused_other"
  ],
  "el": [
   "crafting_pick_ok",
@@ -63,7 +67,11 @@
   "favorites_first_label",
   "tooltip_favorites_first_on",
   "tooltip_favorites_first_off",
-  "options_acc_chattext"
+  "options_acc_chattext",
+  "book_refused_title",
+  "book_refused_raid",
+  "book_refused_cooldown",
+  "book_refused_other"
  ],
  "es": [
   "crafting_pick_ok",
@@ -96,7 +104,11 @@
   "favorites_first_label",
   "tooltip_favorites_first_on",
   "tooltip_favorites_first_off",
-  "options_acc_chattext"
+  "options_acc_chattext",
+  "book_refused_title",
+  "book_refused_raid",
+  "book_refused_cooldown",
+  "book_refused_other"
  ],
  "fr": [
   "crafting_pick_ok",
@@ -129,7 +141,11 @@
   "favorites_first_label",
   "tooltip_favorites_first_on",
   "tooltip_favorites_first_off",
-  "options_acc_chattext"
+  "options_acc_chattext",
+  "book_refused_title",
+  "book_refused_raid",
+  "book_refused_cooldown",
+  "book_refused_other"
  ],
  "it": [
   "crafting_pick_ok",
@@ -162,7 +178,11 @@
   "favorites_first_label",
   "tooltip_favorites_first_on",
   "tooltip_favorites_first_off",
-  "options_acc_chattext"
+  "options_acc_chattext",
+  "book_refused_title",
+  "book_refused_raid",
+  "book_refused_cooldown",
+  "book_refused_other"
  ],
  "ja": [
   "crafting_pick_ok",
@@ -195,7 +215,11 @@
   "favorites_first_label",
   "tooltip_favorites_first_on",
   "tooltip_favorites_first_off",
-  "options_acc_chattext"
+  "options_acc_chattext",
+  "book_refused_title",
+  "book_refused_raid",
+  "book_refused_cooldown",
+  "book_refused_other"
  ],
  "ko": [
   "crafting_pick_ok",
@@ -228,7 +252,11 @@
   "favorites_first_label",
   "tooltip_favorites_first_on",
   "tooltip_favorites_first_off",
-  "options_acc_chattext"
+  "options_acc_chattext",
+  "book_refused_title",
+  "book_refused_raid",
+  "book_refused_cooldown",
+  "book_refused_other"
  ],
  "nl": [
   "crafting_pick_ok",
@@ -261,7 +289,11 @@
   "favorites_first_label",
   "tooltip_favorites_first_on",
   "tooltip_favorites_first_off",
-  "options_acc_chattext"
+  "options_acc_chattext",
+  "book_refused_title",
+  "book_refused_raid",
+  "book_refused_cooldown",
+  "book_refused_other"
  ],
  "pl": [
   "crafting_pick_ok",
@@ -294,7 +326,11 @@
   "favorites_first_label",
   "tooltip_favorites_first_on",
   "tooltip_favorites_first_off",
-  "options_acc_chattext"
+  "options_acc_chattext",
+  "book_refused_title",
+  "book_refused_raid",
+  "book_refused_cooldown",
+  "book_refused_other"
  ],
  "pt": [
   "crafting_pick_ok",
@@ -327,7 +363,11 @@
   "favorites_first_label",
   "tooltip_favorites_first_on",
   "tooltip_favorites_first_off",
-  "options_acc_chattext"
+  "options_acc_chattext",
+  "book_refused_title",
+  "book_refused_raid",
+  "book_refused_cooldown",
+  "book_refused_other"
  ],
  "ru": [
   "crafting_pick_ok",
@@ -360,7 +400,11 @@
   "favorites_first_label",
   "tooltip_favorites_first_on",
   "tooltip_favorites_first_off",
-  "options_acc_chattext"
+  "options_acc_chattext",
+  "book_refused_title",
+  "book_refused_raid",
+  "book_refused_cooldown",
+  "book_refused_other"
  ],
  "tr": [
   "crafting_pick_ok",
@@ -393,7 +437,11 @@
   "favorites_first_label",
   "tooltip_favorites_first_on",
   "tooltip_favorites_first_off",
-  "options_acc_chattext"
+  "options_acc_chattext",
+  "book_refused_title",
+  "book_refused_raid",
+  "book_refused_cooldown",
+  "book_refused_other"
  ],
  "zh": [
   "crafting_pick_ok",
@@ -426,6 +474,10 @@
   "favorites_first_label",
   "tooltip_favorites_first_on",
   "tooltip_favorites_first_off",
-  "options_acc_chattext"
+  "options_acc_chattext",
+  "book_refused_title",
+  "book_refused_raid",
+  "book_refused_cooldown",
+  "book_refused_other"
  ]
 }
