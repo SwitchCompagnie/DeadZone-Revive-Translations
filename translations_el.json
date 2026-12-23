@@ -11467,5 +11467,9 @@
  "favorites_first_label": "ΠΑΝΩ",
  "tooltip_favorites_first_on": "Πρώτα τα αγαπημένα: ναι. Κλικ για κοινή ταξινόμηση όλων",
  "tooltip_favorites_first_off": "Πρώτα τα αγαπημένα: όχι. Κλικ για εμφάνιση των αγαπημένων πρώτα",
- "options_acc_chattext": "ΜΕΓΕΘΟΣ ΚΕΙΜΕΝΟΥ CHAT"
+ "options_acc_chattext": "ΜΕΓΕΘΟΣ ΚΕΙΜΕΝΟΥ CHAT",
+ "book_refused_title": "Το βιβλίο δεν άλλαξε",
+ "book_refused_raid": "Έκανες επιδρομή σε άλλον παίκτη τις τελευταίες 24 ώρες. %s: διαθέσιμο ξανά σε %s.",
+ "book_refused_cooldown": "%s: σε αναμονή. Διαθέσιμο ξανά σε %s.",
+ "book_refused_other": "Ο διακομιστής δεν δέχτηκε αυτή την αλλαγή. Τα βιβλία σου έμειναν όπως ήταν."
 }

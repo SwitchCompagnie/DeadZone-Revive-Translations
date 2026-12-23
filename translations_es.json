@@ -11467,5 +11467,9 @@
  "favorites_first_label": "TOP",
  "tooltip_favorites_first_on": "Favoritos primero: sí. Haz clic para ordenar todo junto",
  "tooltip_favorites_first_off": "Favoritos primero: no. Haz clic para mostrar primero los favoritos",
- "options_acc_chattext": "TAMAÑO DEL TEXTO DEL CHAT"
+ "options_acc_chattext": "TAMAÑO DEL TEXTO DEL CHAT",
+ "book_refused_title": "Libro no cambiado",
+ "book_refused_raid": "Has asaltado a otro jugador en las últimas 24 horas. %s se podrá equipar de nuevo en %s.",
+ "book_refused_cooldown": "%s está en enfriamiento. Se podrá equipar de nuevo en %s.",
+ "book_refused_other": "El servidor no ha aceptado este cambio. Tus libros siguen como estaban."
 }

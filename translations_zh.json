@@ -11467,5 +11467,9 @@
  "favorites_first_label": "置顶",
  "tooltip_favorites_first_on": "收藏优先：开。点击后所有物品一起排序",
  "tooltip_favorites_first_off": "收藏优先：关。点击后优先显示收藏",
- "options_acc_chattext": "聊天文字大小"
+ "options_acc_chattext": "聊天文字大小",
+ "book_refused_title": "书籍未更改",
+ "book_refused_raid": "你在过去24小时内突袭过其他玩家。%s可再次装备的剩余时间：%s",
+ "book_refused_cooldown": "%s正在冷却。可再次装备的剩余时间：%s",
+ "book_refused_other": "服务器未接受此更改。你的书籍保持原样。"
 }

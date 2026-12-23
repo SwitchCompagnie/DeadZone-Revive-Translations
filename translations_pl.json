@@ -11467,5 +11467,9 @@
  "favorites_first_label": "GÓRA",
  "tooltip_favorites_first_on": "Najpierw ulubione: wł. Kliknij, aby sortować wszystko razem",
  "tooltip_favorites_first_off": "Najpierw ulubione: wył. Kliknij, aby pokazać najpierw ulubione",
- "options_acc_chattext": "ROZMIAR TEKSTU CZATU"
+ "options_acc_chattext": "ROZMIAR TEKSTU CZATU",
+ "book_refused_title": "Książka nie została zmieniona",
+ "book_refused_raid": "W ciągu ostatnich 24 godzin najechałeś innego gracza. %s: ponowne założenie możliwe za %s.",
+ "book_refused_cooldown": "%s: trwa odnowienie. Ponowne założenie możliwe za %s.",
+ "book_refused_other": "Serwer nie przyjął tej zmiany. Twoje książki pozostały bez zmian."
 }

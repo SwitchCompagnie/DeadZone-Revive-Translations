@@ -534,5 +534,9 @@
  "favorites_first_label": "TOP",
  "tooltip_favorites_first_on": "Favourites first: on. Click to sort everything together",
  "tooltip_favorites_first_off": "Favourites first: off. Click to list favourites first",
- "options_acc_chattext": "CHAT TEXT SIZE"
+ "options_acc_chattext": "CHAT TEXT SIZE",
+ "book_refused_title": "Book not changed",
+ "book_refused_raid": "You raided another player in the last 24 hours. %s can be equipped again in %s.",
+ "book_refused_cooldown": "%s is on cooldown. It can be equipped again in %s.",
+ "book_refused_other": "The server didn't accept this change. Your books are as they were."
 }

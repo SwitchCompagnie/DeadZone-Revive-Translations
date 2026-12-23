@@ -11467,5 +11467,9 @@
  "favorites_first_label": "TOPO",
  "tooltip_favorites_first_on": "Favoritos primeiro: sim. Clique para ordenar tudo junto",
  "tooltip_favorites_first_off": "Favoritos primeiro: não. Clique para mostrar os favoritos primeiro",
- "options_acc_chattext": "TAMANHO DO TEXTO DO CHAT"
+ "options_acc_chattext": "TAMANHO DO TEXTO DO CHAT",
+ "book_refused_title": "Livro não alterado",
+ "book_refused_raid": "Você atacou outro jogador nas últimas 24 horas. %s poderá ser equipado novamente em %s.",
+ "book_refused_cooldown": "%s está em recarga. Poderá ser equipado novamente em %s.",
+ "book_refused_other": "O servidor não aceitou esta mudança. Seus livros continuam como estavam."
 }
