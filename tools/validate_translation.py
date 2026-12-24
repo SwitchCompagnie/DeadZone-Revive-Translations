@@ -8,6 +8,8 @@ from lang_keys import all_english, load_translation
 
 PLACEHOLDER = re.compile(r"%(?:[A-Za-z]|[0-9](?![0-9]))")  # not a percentage ("%100" in Turkish)
 TAG = re.compile(r"<[^>]+>")
+OPEN_TAG = re.compile(r"<(?!\s)")  # a < left once the complete tags are removed
+CDATA = ("<![CDATA[", "]]>")
 
 
 def placeholders(s):
@@ -48,6 +50,13 @@ def main():
         if not dst:
             continue
         translated += 1
+        if any(marker in dst for marker in CDATA):
+            errors += 1
+            print(f"CDATA     {key}: a translation cannot contain a CDATA marker")
+            continue
+        if OPEN_TAG.search(TAG.sub("", dst)):
+            errors += 1
+            print(f"OPEN TAG  {key}: a tag is not closed with >")
         if placeholders(src) != placeholders(dst):
             errors += 1
             print(f"PLACEHOLD {key}: {src!r}")

@@ -48,6 +48,9 @@ def main():
 
     en, leaves = read_en()
     trans = load_translation(trans_path)
+    for key, dst in trans.items():
+        if isinstance(dst, str) and "]]>" in dst:
+            raise ValueError(f"{trans_path}: {key} contains a CDATA terminator")
 
     parts = []
     pos = 0
