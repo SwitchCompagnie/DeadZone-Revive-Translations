@@ -10933,6 +10933,7 @@
  "options_vid_vector": "Vektor-Qualität",
  "options_vid_hint": "Hardwarebeschleunigung automatisch, wenn unterstützt. Das Limit betrifft nur die Darstellung. Im Hintergrund wird mit 15 gerendert.",
  "options_ctrl_quick_recycle": "Umschalt + Klick recycelt sofort",
+ "options_ctrl_quick_recycle_ctrl": "Strg + Klick recycelt sofort",
  "blds.super-suli-founder": "Super Suli Founder",
  "bld_desc.super-suli-founder": "Steinstatue von Super Suli Founder. Nur eine pro Lager.",
  "stat.resource-depot-brookvaleWest": "In Depots gefundene Ressourcen",

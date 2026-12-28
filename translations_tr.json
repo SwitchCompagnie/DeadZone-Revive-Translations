@@ -10933,6 +10933,7 @@
  "options_vid_vector": "Vektör Kalitesi",
  "options_vid_hint": "Donanım hızlandırma desteklendiğinde otomatiktir. Çizim sınırı yalnızca görselleri etkiler. Arka plan modu çizimi 15'e düşürür.",
  "options_ctrl_quick_recycle": "Shift + tık anında geri dönüştürür",
+ "options_ctrl_quick_recycle_ctrl": "Ctrl + tık anında geri dönüştürür",
  "blds.super-suli-founder": "Super Suli Founder",
  "bld_desc.super-suli-founder": "Super Suli Founder'ın taş heykeli. Kamp başına bir adetle sınırlı.",
  "stat.resource-depot-brookvaleWest": "Depolarda Bulunan Kaynaklar",

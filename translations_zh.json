@@ -10933,6 +10933,7 @@
  "options_vid_vector": "矢量质量",
  "options_vid_hint": "在支持时自动启用硬件加速。渲染上限仅影响画面。后台模式会将渲染降至15。",
  "options_ctrl_quick_recycle": "Shift + 点击 立即回收",
+ "options_ctrl_quick_recycle_ctrl": "Ctrl + 点击 立即回收",
  "blds.super-suli-founder": "Super Suli Founder",
  "bld_desc.super-suli-founder": "Super Suli Founder的石像。每个营地限一座。",
  "stat.resource-depot-brookvaleWest": "在车站找到的资源",
