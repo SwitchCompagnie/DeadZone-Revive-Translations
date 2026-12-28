@@ -9443,6 +9443,8 @@
  "achievements.trapsTriggered_1_desc": "Triggered %s traps",
  "achievements.trapDisarmTriggered_1_name": "Ain't Nobody Got Time For That",
  "achievements.trapDisarmTriggered_1_desc": "Failed %s trap disarms",
+ "achievements.gearLockout_1_name": "What now?",
+ "achievements.gearLockout_1_desc": "Got stuck with a book that left you nothing to equip",
  "chat.tooltip_close": "Disconnect",
  "chat.tooltip_dock": "Dock",
  "chat.tooltip_undock": "Undock",

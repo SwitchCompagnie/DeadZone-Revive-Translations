@@ -12849,6 +12849,9 @@
 			<trapDisarmTriggered_1_name><![CDATA[Ain't Nobody Got Time For That]]></trapDisarmTriggered_1_name>
 			<trapDisarmTriggered_1_desc><![CDATA[Failed %s trap disarms]]></trapDisarmTriggered_1_desc>
 
+			<gearLockout_1_name><![CDATA[What now?]]></gearLockout_1_name>
+			<gearLockout_1_desc><![CDATA[Got stuck with a book that left you nothing to equip]]></gearLockout_1_desc>
+
 			
 		</achievements>
 		

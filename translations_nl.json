@@ -9443,6 +9443,8 @@
  "achievements.trapsTriggered_1_desc": "%s vallen geactiveerd",
  "achievements.trapDisarmTriggered_1_name": "Daar heeft niemand tijd voor",
  "achievements.trapDisarmTriggered_1_desc": "%s keer een val niet ontmanteld",
+ "achievements.gearLockout_1_name": "En nu?",
+ "achievements.gearLockout_1_desc": "Je zit vast aan een boek waardoor je niets meer kunt uitrusten",
  "chat.tooltip_close": "Verbreken",
  "chat.tooltip_dock": "Kade",
  "chat.tooltip_undock": "Losmaken",

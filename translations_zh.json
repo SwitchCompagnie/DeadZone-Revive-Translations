@@ -9443,6 +9443,8 @@
  "achievements.trapsTriggered_1_desc": "触发了%s个陷阱",
  "achievements.trapDisarmTriggered_1_name": "没人有空干这个",
  "achievements.trapDisarmTriggered_1_desc": "拆除陷阱失败%s次",
+ "achievements.gearLockout_1_name": "现在怎么办？",
+ "achievements.gearLockout_1_desc": "被一本书困住，没有任何可装备的物品",
  "chat.tooltip_close": "断开连接",
  "chat.tooltip_dock": "码头",
  "chat.tooltip_undock": "取消停靠",

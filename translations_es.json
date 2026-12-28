@@ -9443,6 +9443,8 @@
  "achievements.trapsTriggered_1_desc": "Activaste %s trampas",
  "achievements.trapDisarmTriggered_1_name": "Nadie Tiene Tiempo Para Eso",
  "achievements.trapDisarmTriggered_1_desc": "Fallaste %s desarmes de trampa",
+ "achievements.gearLockout_1_name": "¿Y ahora qué?",
+ "achievements.gearLockout_1_desc": "Te quedaste atrapado con un libro que no te deja equipar nada",
  "chat.tooltip_close": "Desconectar",
  "chat.tooltip_dock": "Muelle",
  "chat.tooltip_undock": "Desacoplar",

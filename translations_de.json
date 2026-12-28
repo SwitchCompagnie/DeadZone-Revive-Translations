@@ -9443,6 +9443,8 @@
  "achievements.trapsTriggered_1_desc": "%s Fallen ausgelöst",
  "achievements.trapDisarmTriggered_1_name": "Dafür hat keiner Zeit",
  "achievements.trapDisarmTriggered_1_desc": "%s Entschärfungen misslungen",
+ "achievements.gearLockout_1_name": "Und jetzt?",
+ "achievements.gearLockout_1_desc": "Du steckst mit einem Buch fest, das dir nichts zum Ausrüsten lässt",
  "chat.tooltip_close": "Trennen",
  "chat.tooltip_dock": "Hafen",
  "chat.tooltip_undock": "Abkoppeln",
