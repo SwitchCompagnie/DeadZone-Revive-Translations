@@ -10933,6 +10933,7 @@
  "options_vid_vector": "Qualité vectorielle",
  "options_vid_hint": "Accélération matérielle automatique si compatible. La limite agit sur le rendu uniquement. Rendu à 15 en arrière-plan.",
  "options_ctrl_quick_recycle": "Maj + clic recycle sans confirmation",
+ "options_ctrl_quick_recycle_ctrl": "Ctrl + clic recycle sans confirmation",
  "blds.super-suli-founder": "Super Suli Founder",
  "bld_desc.super-suli-founder": "Statue de pierre de Super Suli Founder. Limitée à une par camp.",
  "stat.resource-depot-brookvaleWest": "Ressources trouvées dans les dépôts",

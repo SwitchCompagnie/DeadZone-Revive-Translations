@@ -10933,6 +10933,7 @@
  "options_vid_vector": "Качество векторов",
  "options_vid_hint": "Аппаратное ускорение включается автоматически, если поддерживается. Лимит отрисовки влияет только на графику. В фоновом режиме отрисовка снижается до 15.",
  "options_ctrl_quick_recycle": "Shift + клик: переработка сразу",
+ "options_ctrl_quick_recycle_ctrl": "Ctrl + клик: переработка сразу",
  "blds.super-suli-founder": "Super Suli Founder",
  "bld_desc.super-suli-founder": "Каменная статуя Super Suli Founder. Не более одной на лагерь.",
  "stat.resource-depot-brookvaleWest": "Ресурсы из депо",

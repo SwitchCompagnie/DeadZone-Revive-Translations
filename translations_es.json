@@ -10933,6 +10933,7 @@
  "options_vid_vector": "Calidad Vectorial",
  "options_vid_hint": "Aceleración de hardware automática si es compatible. El límite solo afecta al renderizado. Renderizado a 15 en segundo plano.",
  "options_ctrl_quick_recycle": "Mayús + clic recicla al instante",
+ "options_ctrl_quick_recycle_ctrl": "Ctrl + clic recicla al instante",
  "blds.super-suli-founder": "Super Suli Founder",
  "bld_desc.super-suli-founder": "Estatua de piedra de Super Suli Founder. Limitada a una por recinto.",
  "stat.resource-depot-brookvaleWest": "Recursos encontrados en depósitos",

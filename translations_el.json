@@ -10933,6 +10933,7 @@
  "options_vid_vector": "Ποιότητα διανυσμ.",
  "options_vid_hint": "Η επιτάχυνση υλικού είναι αυτόματη όταν υποστηρίζεται. Το όριο απόδοσης επηρεάζει μόνο τα γραφικά. Στο παρασκήνιο η απόδοση μειώνεται στα 15.",
  "options_ctrl_quick_recycle": "Shift + κλικ ανακυκλώνει αμέσως",
+ "options_ctrl_quick_recycle_ctrl": "Ctrl + κλικ ανακυκλώνει αμέσως",
  "blds.super-suli-founder": "Super Suli Founder",
  "bld_desc.super-suli-founder": "Πέτρινο άγαλμα του Super Suli Founder. Μόνο ένα ανά βάση.",
  "stat.resource-depot-brookvaleWest": "Πόροι από Αμαξοστάσια",

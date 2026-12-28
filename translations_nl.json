@@ -10933,6 +10933,7 @@
  "options_vid_vector": "Vectorkwaliteit",
  "options_vid_hint": "Hardwareversnelling is automatisch als dit wordt ondersteund. De renderlimiet heeft alleen invloed op beelden. De achtergrondmodus verlaagt het renderen naar 15.",
  "options_ctrl_quick_recycle": "Shift + klik recyclet direct",
+ "options_ctrl_quick_recycle_ctrl": "Ctrl + klik recyclet direct",
  "blds.super-suli-founder": "Super Suli Founder",
  "bld_desc.super-suli-founder": "Stenen standbeeld van Super Suli Founder. Maximaal één per kamp.",
  "stat.resource-depot-brookvaleWest": "Grondstoffen gevonden in depots",

@@ -10933,6 +10933,7 @@
  "options_vid_vector": "Jakość wektorów",
  "options_vid_hint": "Akceleracja sprzętowa włącza się automatycznie, gdy jest obsługiwana. Limit renderowania wpływa tylko na grafikę. Tryb w tle ogranicza renderowanie do 15.",
  "options_ctrl_quick_recycle": "Shift + klik od razu przetwarza",
+ "options_ctrl_quick_recycle_ctrl": "Ctrl + klik od razu przetwarza",
  "blds.super-suli-founder": "Super Suli Founder",
  "bld_desc.super-suli-founder": "Kamienny posąg Super Suli Founder. Limit: jeden na obóz.",
  "stat.resource-depot-brookvaleWest": "Surowce z zajezdni",

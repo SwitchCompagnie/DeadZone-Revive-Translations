@@ -1,5 +1,6 @@
 {
  "options_ctrl_quick_recycle": "Shift + Click Recycles Instantly",
+ "options_ctrl_quick_recycle_ctrl": "Ctrl + Click Recycles Instantly",
  "blds.super-suli-founder": "Super Suli Founder",
  "bld_desc.super-suli-founder": "Stone statue of Super Suli Founder. Limited to one per compound.",
  "stat.resource-depot-brookvaleWest": "Resources Found in Depots",
