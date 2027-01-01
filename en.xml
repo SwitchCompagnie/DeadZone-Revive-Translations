@@ -8169,7 +8169,7 @@
 			
 			
 			<inc-food-water-inc-drops><![CDATA[Furious Search]]></inc-food-water-inc-drops>
-			<dec-food-water-drops><![CDATA[Eyes for Survival]]></dec-food-water-drops>
+			<inc-food-water-drops><![CDATA[Eyes for Survival]]></inc-food-water-drops>
 			<dec-firearm-dmg-dec-ammo><![CDATA[Shoot Softly]]></dec-firearm-dmg-dec-ammo>
 			<inc-consumption-inc-melee-damage><![CDATA[Melee Effort]]></inc-consumption-inc-melee-damage>
 			<dec-action-dec-item-quality><![CDATA[Vague Search]]></dec-action-dec-item-quality>
@@ -8404,7 +8404,7 @@
 			<inc-ammo-drops><![CDATA[A guide to this year's ammunition, supply and demand.]]></inc-ammo-drops>
 			
 			<inc-food-water-inc-drops><![CDATA["By increasing your daily dietary intake, you can increase your activity level substanitally"]]></inc-food-water-inc-drops>
-			<dec-food-water-drops><![CDATA["Focus on finding the bare essentials. Food and water are your prime objectives."]]></dec-food-water-drops>
+			<inc-food-water-drops><![CDATA["Focus on finding the bare essentials. Food and water are your prime objectives."]]></inc-food-water-drops>
 			<dec-firearm-dmg-dec-ammo><![CDATA[A guide to more accurate shooting. Decreases the damage you can do with firearms while conserving ammunition.]]></dec-firearm-dmg-dec-ammo>
 			<inc-consumption-inc-melee-damage><![CDATA["A warrior needs fuel. Fuel in equals damage out. Feed your warrior."]]></inc-consumption-inc-melee-damage>
 			<dec-action-dec-item-quality><![CDATA["Search, like, around the area and stuff. You know, like, quickly."]]></dec-action-dec-item-quality>
@@ -8633,7 +8633,7 @@
 			</ZombieCriticals>
 			<WeaponGearLevelLimit low="1">
 				<pos><![CDATA[Increases Level Requirement for Weapons and Gear on Missions by <b>%s</b>]]></pos>
-				<neg><![CDATA[TEMPORARILY DISABLED - Reduces Level Requirement for Weapons and Gear on Missions by <b>%s</b>]]></neg>
+				<neg><![CDATA[Reduces Level Requirement for Weapons and Gear on Missions by <b>%s</b>]]></neg>
 			</WeaponGearLevelLimit>
 			<JunkFindChance low="1">
 				<pos><![CDATA[Increases chance of Finding Junk by <b>%s%</b>]]></pos>
