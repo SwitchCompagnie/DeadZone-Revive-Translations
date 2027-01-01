@@ -9443,6 +9443,8 @@
  "achievements.trapsTriggered_1_desc": "Attivate %s trappole",
  "achievements.trapDisarmTriggered_1_name": "Non Ho Tempo Per Queste Cose",
  "achievements.trapDisarmTriggered_1_desc": "%s disinneschi di trappole falliti",
+ "achievements.gearLockout_1_name": "E adesso?",
+ "achievements.gearLockout_1_desc": "Sei bloccato con un libro che non ti lascia nulla da equipaggiare",
  "chat.tooltip_close": "Disconnetti",
  "chat.tooltip_dock": "Molo",
  "chat.tooltip_undock": "Sgancia",

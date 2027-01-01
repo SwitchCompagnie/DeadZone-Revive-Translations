@@ -9443,6 +9443,8 @@
  "achievements.trapsTriggered_1_desc": "Πάτησες %s παγίδες",
  "achievements.trapDisarmTriggered_1_name": "Δεν Έχει Κανείς Χρόνο Γι' Αυτό",
  "achievements.trapDisarmTriggered_1_desc": "%s αποτυχίες αφοπλισμού",
+ "achievements.gearLockout_1_name": "Και τώρα;",
+ "achievements.gearLockout_1_desc": "Κόλλησες με ένα βιβλίο που δεν σου άφησε τίποτα να εξοπλίσεις",
  "chat.tooltip_close": "Αποσύνδεση",
  "chat.tooltip_dock": "Αποβάθρα",
  "chat.tooltip_undock": "Αποσύνδεση",

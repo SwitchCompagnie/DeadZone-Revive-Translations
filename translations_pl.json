@@ -9443,6 +9443,8 @@
  "achievements.trapsTriggered_1_desc": "Uruchomiono %s pułapek",
  "achievements.trapDisarmTriggered_1_name": "Nikt nie ma na to czasu",
  "achievements.trapDisarmTriggered_1_desc": "Nieudane rozbrojenia pułapek: %s",
+ "achievements.gearLockout_1_name": "I co teraz?",
+ "achievements.gearLockout_1_desc": "Utknięcie z książką, przez którą nie da się niczego założyć",
  "chat.tooltip_close": "Rozłącz",
  "chat.tooltip_dock": "Dok",
  "chat.tooltip_undock": "Odłącz",

@@ -9443,6 +9443,8 @@
  "achievements.trapsTriggered_1_desc": "トラップを%s回作動させた",
  "achievements.trapDisarmTriggered_1_name": "そんな暇はない",
  "achievements.trapDisarmTriggered_1_desc": "トラップ解除に%s回失敗した",
+ "achievements.gearLockout_1_name": "さて、どうする？",
+ "achievements.gearLockout_1_desc": "本のせいで装備できるものが何もなくなった",
  "chat.tooltip_close": "切断",
  "chat.tooltip_dock": "埠頭",
  "chat.tooltip_undock": "ドッキング解除",

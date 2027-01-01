@@ -9443,6 +9443,8 @@
  "achievements.trapsTriggered_1_desc": "Сработало ловушек: %s",
  "achievements.trapDisarmTriggered_1_name": "Ни у кого нет на это времени",
  "achievements.trapDisarmTriggered_1_desc": "Неудачных разминирований: %s",
+ "achievements.gearLockout_1_name": "И что теперь?",
+ "achievements.gearLockout_1_desc": "Книга не оставила вам ничего, что можно надеть",
  "chat.tooltip_close": "Отключиться",
  "chat.tooltip_dock": "Пристань",
  "chat.tooltip_undock": "Открепить",

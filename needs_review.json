@@ -366,7 +366,9 @@
   "benchmark_copied",
   "tooltip.master_volume",
   "options_gen_temperature_unit",
-  "msg_touch_heal"
+  "msg_touch_heal",
+  "achievements.gearLockout_1_name",
+  "achievements.gearLockout_1_desc"
  ],
  "el": [
   "crafting_pick_ok",
@@ -734,7 +736,9 @@
   "benchmark_copied",
   "tooltip.master_volume",
   "options_gen_temperature_unit",
-  "msg_touch_heal"
+  "msg_touch_heal",
+  "achievements.gearLockout_1_name",
+  "achievements.gearLockout_1_desc"
  ],
  "es": [
   "crafting_pick_ok",
@@ -1103,7 +1107,9 @@
   "benchmark_copied",
   "tooltip.master_volume",
   "options_gen_temperature_unit",
-  "msg_touch_heal"
+  "msg_touch_heal",
+  "achievements.gearLockout_1_name",
+  "achievements.gearLockout_1_desc"
  ],
  "fr": [
   "crafting_pick_ok",
@@ -1475,7 +1481,9 @@
   "benchmark_copied",
   "tooltip.master_volume",
   "options_gen_temperature_unit",
-  "msg_touch_heal"
+  "msg_touch_heal",
+  "achievements.gearLockout_1_name",
+  "achievements.gearLockout_1_desc"
  ],
  "it": [
   "crafting_pick_ok",
@@ -1844,7 +1852,9 @@
   "benchmark_copied",
   "tooltip.master_volume",
   "options_gen_temperature_unit",
-  "msg_touch_heal"
+  "msg_touch_heal",
+  "achievements.gearLockout_1_name",
+  "achievements.gearLockout_1_desc"
  ],
  "ja": [
   "crafting_pick_ok",
@@ -2212,7 +2222,9 @@
   "benchmark_copied",
   "tooltip.master_volume",
   "options_gen_temperature_unit",
-  "msg_touch_heal"
+  "msg_touch_heal",
+  "achievements.gearLockout_1_name",
+  "achievements.gearLockout_1_desc"
  ],
  "ko": [
   "crafting_pick_ok",
@@ -2580,7 +2592,9 @@
   "benchmark_copied",
   "tooltip.master_volume",
   "options_gen_temperature_unit",
-  "msg_touch_heal"
+  "msg_touch_heal",
+  "achievements.gearLockout_1_name",
+  "achievements.gearLockout_1_desc"
  ],
  "nl": [
   "crafting_pick_ok",
@@ -2948,7 +2962,9 @@
   "benchmark_copied",
   "tooltip.master_volume",
   "options_gen_temperature_unit",
-  "msg_touch_heal"
+  "msg_touch_heal",
+  "achievements.gearLockout_1_name",
+  "achievements.gearLockout_1_desc"
  ],
  "pl": [
   "crafting_pick_ok",
@@ -3316,7 +3332,9 @@
   "benchmark_copied",
   "tooltip.master_volume",
   "options_gen_temperature_unit",
-  "msg_touch_heal"
+  "msg_touch_heal",
+  "achievements.gearLockout_1_name",
+  "achievements.gearLockout_1_desc"
  ],
  "pt": [
   "crafting_pick_ok",
@@ -3685,7 +3703,9 @@
   "benchmark_copied",
   "tooltip.master_volume",
   "options_gen_temperature_unit",
-  "msg_touch_heal"
+  "msg_touch_heal",
+  "achievements.gearLockout_1_name",
+  "achievements.gearLockout_1_desc"
  ],
  "ru": [
   "crafting_pick_ok",
@@ -4053,7 +4073,9 @@
   "benchmark_copied",
   "tooltip.master_volume",
   "options_gen_temperature_unit",
-  "msg_touch_heal"
+  "msg_touch_heal",
+  "achievements.gearLockout_1_name",
+  "achievements.gearLockout_1_desc"
  ],
  "tr": [
   "crafting_pick_ok",
@@ -4421,7 +4443,9 @@
   "benchmark_copied",
   "tooltip.master_volume",
   "options_gen_temperature_unit",
-  "msg_touch_heal"
+  "msg_touch_heal",
+  "achievements.gearLockout_1_name",
+  "achievements.gearLockout_1_desc"
  ],
  "zh": [
   "crafting_pick_ok",
@@ -4789,6 +4813,8 @@
   "benchmark_copied",
   "tooltip.master_volume",
   "options_gen_temperature_unit",
-  "msg_touch_heal"
+  "msg_touch_heal",
+  "achievements.gearLockout_1_name",
+  "achievements.gearLockout_1_desc"
  ]
 }

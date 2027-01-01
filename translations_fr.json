@@ -9443,6 +9443,8 @@
  "achievements.trapsTriggered_1_desc": "%s pièges déclenchés",
  "achievements.trapDisarmTriggered_1_name": "On n'a pas que ça à faire",
  "achievements.trapDisarmTriggered_1_desc": "%s désamorçages de piège ratés",
+ "achievements.gearLockout_1_name": "Et maintenant ?",
+ "achievements.gearLockout_1_desc": "Coincé avec un livre qui ne vous laisse rien à équiper",
  "chat.tooltip_close": "Déconnecter",
  "chat.tooltip_dock": "Dock",
  "chat.tooltip_undock": "Détacher",

@@ -9443,6 +9443,8 @@
  "achievements.trapsTriggered_1_desc": "Acionou %s armadilhas",
  "achievements.trapDisarmTriggered_1_name": "Ninguém Tem Tempo pra Isso",
  "achievements.trapDisarmTriggered_1_desc": "Falhou em %s desarmes de armadilha",
+ "achievements.gearLockout_1_name": "E agora?",
+ "achievements.gearLockout_1_desc": "Ficou preso a um livro que não deixa nada para equipar",
  "chat.tooltip_close": "Desconectar",
  "chat.tooltip_dock": "Doca",
  "chat.tooltip_undock": "Desatracar",

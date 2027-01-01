@@ -9443,6 +9443,8 @@
  "achievements.trapsTriggered_1_desc": "%s tuzak tetiklendi",
  "achievements.trapDisarmTriggered_1_name": "Kimsenin Buna Vakti Yok",
  "achievements.trapDisarmTriggered_1_desc": "%s tuzak etkisizleştirme başarısız",
+ "achievements.gearLockout_1_name": "Şimdi ne olacak?",
+ "achievements.gearLockout_1_desc": "Kuşanacak hiçbir şey bırakmayan bir kitaba takılı kaldın",
  "chat.tooltip_close": "Bağlantıyı Kes",
  "chat.tooltip_dock": "Rıhtım",
  "chat.tooltip_undock": "Ayır",
