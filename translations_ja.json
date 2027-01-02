@@ -11844,5 +11844,9 @@
  "btn_touch_heal": "治療",
  "bld_touch_construct": "建設",
  "bld_touch_rotate": "回転",
- "maintenance_timer": "メンテナンス"
+ "maintenance_timer": "メンテナンス",
+ "msg_right_click_search": "探索 [右クリック]",
+ "msg_right_click_disarm": "<font color=\"#DCDCDC\">罠を解除：</font> %s [右クリック]",
+ "pvp_help_interaction_right_msg": "拠点の襲撃中、<font color=\"#28BE48\"><b>[SPACEまたはE]</b>を押しながら<b>右クリック</b></font>で、建物の<b>探索</b>、<b>制圧</b>、<b>解除</b>、<b>攻撃</b>ができます。",
+ "pvp_help_trapdisarming_right_msg": "<b>[SPACE]</b>を押しながら<b>右クリック</b>で<b>解除</b><br/><br/>発見された罠はどの生存者でも解除できます。解除に失敗すると罠が作動します。"
 }

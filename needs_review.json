@@ -369,7 +369,11 @@
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
   "achievements.gearLockout_1_desc",
-  "maintenance_timer"
+  "maintenance_timer",
+  "msg_right_click_search",
+  "msg_right_click_disarm",
+  "pvp_help_interaction_right_msg",
+  "pvp_help_trapdisarming_right_msg"
  ],
  "el": [
   "crafting_pick_ok",
@@ -740,7 +744,11 @@
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
   "achievements.gearLockout_1_desc",
-  "maintenance_timer"
+  "maintenance_timer",
+  "msg_right_click_search",
+  "msg_right_click_disarm",
+  "pvp_help_interaction_right_msg",
+  "pvp_help_trapdisarming_right_msg"
  ],
  "es": [
   "crafting_pick_ok",
@@ -1112,7 +1120,11 @@
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
   "achievements.gearLockout_1_desc",
-  "maintenance_timer"
+  "maintenance_timer",
+  "msg_right_click_search",
+  "msg_right_click_disarm",
+  "pvp_help_interaction_right_msg",
+  "pvp_help_trapdisarming_right_msg"
  ],
  "fr": [
   "crafting_pick_ok",
@@ -1487,7 +1499,11 @@
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
   "achievements.gearLockout_1_desc",
-  "maintenance_timer"
+  "maintenance_timer",
+  "msg_right_click_search",
+  "msg_right_click_disarm",
+  "pvp_help_interaction_right_msg",
+  "pvp_help_trapdisarming_right_msg"
  ],
  "it": [
   "crafting_pick_ok",
@@ -1859,7 +1875,11 @@
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
   "achievements.gearLockout_1_desc",
-  "maintenance_timer"
+  "maintenance_timer",
+  "msg_right_click_search",
+  "msg_right_click_disarm",
+  "pvp_help_interaction_right_msg",
+  "pvp_help_trapdisarming_right_msg"
  ],
  "ja": [
   "crafting_pick_ok",
@@ -2230,7 +2250,11 @@
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
   "achievements.gearLockout_1_desc",
-  "maintenance_timer"
+  "maintenance_timer",
+  "msg_right_click_search",
+  "msg_right_click_disarm",
+  "pvp_help_interaction_right_msg",
+  "pvp_help_trapdisarming_right_msg"
  ],
  "ko": [
   "crafting_pick_ok",
@@ -2601,7 +2625,11 @@
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
   "achievements.gearLockout_1_desc",
-  "maintenance_timer"
+  "maintenance_timer",
+  "msg_right_click_search",
+  "msg_right_click_disarm",
+  "pvp_help_interaction_right_msg",
+  "pvp_help_trapdisarming_right_msg"
  ],
  "nl": [
   "crafting_pick_ok",
@@ -2972,7 +3000,11 @@
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
   "achievements.gearLockout_1_desc",
-  "maintenance_timer"
+  "maintenance_timer",
+  "msg_right_click_search",
+  "msg_right_click_disarm",
+  "pvp_help_interaction_right_msg",
+  "pvp_help_trapdisarming_right_msg"
  ],
  "pl": [
   "crafting_pick_ok",
@@ -3343,7 +3375,11 @@
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
   "achievements.gearLockout_1_desc",
-  "maintenance_timer"
+  "maintenance_timer",
+  "msg_right_click_search",
+  "msg_right_click_disarm",
+  "pvp_help_interaction_right_msg",
+  "pvp_help_trapdisarming_right_msg"
  ],
  "pt": [
   "crafting_pick_ok",
@@ -3715,7 +3751,11 @@
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
   "achievements.gearLockout_1_desc",
-  "maintenance_timer"
+  "maintenance_timer",
+  "msg_right_click_search",
+  "msg_right_click_disarm",
+  "pvp_help_interaction_right_msg",
+  "pvp_help_trapdisarming_right_msg"
  ],
  "ru": [
   "crafting_pick_ok",
@@ -4086,7 +4126,11 @@
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
   "achievements.gearLockout_1_desc",
-  "maintenance_timer"
+  "maintenance_timer",
+  "msg_right_click_search",
+  "msg_right_click_disarm",
+  "pvp_help_interaction_right_msg",
+  "pvp_help_trapdisarming_right_msg"
  ],
  "tr": [
   "crafting_pick_ok",
@@ -4457,7 +4501,11 @@
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
   "achievements.gearLockout_1_desc",
-  "maintenance_timer"
+  "maintenance_timer",
+  "msg_right_click_search",
+  "msg_right_click_disarm",
+  "pvp_help_interaction_right_msg",
+  "pvp_help_trapdisarming_right_msg"
  ],
  "zh": [
   "crafting_pick_ok",
@@ -4828,6 +4876,10 @@
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
   "achievements.gearLockout_1_desc",
-  "maintenance_timer"
+  "maintenance_timer",
+  "msg_right_click_search",
+  "msg_right_click_disarm",
+  "pvp_help_interaction_right_msg",
+  "pvp_help_trapdisarming_right_msg"
  ]
 }

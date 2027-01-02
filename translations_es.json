@@ -11844,5 +11844,9 @@
  "btn_touch_heal": "Curar",
  "bld_touch_construct": "Construir",
  "bld_touch_rotate": "Rotar",
- "maintenance_timer": "MANTENIMIENTO"
+ "maintenance_timer": "MANTENIMIENTO",
+ "msg_right_click_search": "BUSCAR [ CLIC DERECHO ]",
+ "msg_right_click_disarm": "<font color=\"#DCDCDC\">DESARMAR TRAMPA:</font> %s [ CLIC DER. ]",
+ "pvp_help_interaction_right_msg": "<font color=\"#28BE48\">Mantén <b>[ ESPACIO o E ]</b> y <b>HAZ CLIC DERECHO</b></font> para <b>SAQUEAR</b>, <b>SUPRIMIR</b>, <b>DESARMAR</b> y <b>ATACAR</b> edificios en incursiones.",
+ "pvp_help_trapdisarming_right_msg": "Mantén <b>[ ESPACIO ]</b> y <b>HAZ CLIC DERECHO</b> para <b>DESARMAR</b><br/><br/>Cualquier superviviente puede desarmar trampas detectadas. Si falla, la trampa se activa."
 }

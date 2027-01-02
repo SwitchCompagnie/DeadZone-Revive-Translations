@@ -11844,5 +11844,9 @@
  "btn_touch_heal": "Genezen",
  "bld_touch_construct": "Bouwen",
  "bld_touch_rotate": "Draaien",
- "maintenance_timer": "ONDERHOUD"
+ "maintenance_timer": "ONDERHOUD",
+ "msg_right_click_search": "DOORZOEKEN [ RECHTERKLIK ]",
+ "msg_right_click_disarm": "<font color=\"#DCDCDC\">VAL ONTMANTELEN:</font> %s [ RECHTERKLIK ]",
+ "pvp_help_interaction_right_msg": "<font color=\"#28BE48\">Houd <b>[ SPATIE of E ]</b> ingedrukt en <b>KLIK RECHTS</b></font> om tijdens overvallen op kampen gebouwen te <b>PLUNDEREN</b>, te <b>ONDERDRUKKEN</b>, te <b>ONTMANTELEN</b> en <b>AAN TE VALLEN</b>.",
+ "pvp_help_trapdisarming_right_msg": "Houd <b>[ SPATIE ]</b> ingedrukt en <b>KLIK RECHTS</b> om te <b>ONTMANTELEN</b><br/><br/>Opgespoorde vallen kunnen door elke overlevende worden ontmanteld. Mislukt het ontmantelen, dan gaat de val af."
 }

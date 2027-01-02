@@ -11844,5 +11844,9 @@
  "btn_touch_heal": "治疗",
  "bld_touch_construct": "建造",
  "bld_touch_rotate": "旋转",
- "maintenance_timer": "维护"
+ "maintenance_timer": "维护",
+ "msg_right_click_search": "搜索 [ 右键 ]",
+ "msg_right_click_disarm": "<font color=\"#DCDCDC\">拆除陷阱：</font>%s [ 右键 ]",
+ "pvp_help_interaction_right_msg": "在营地突袭中，<font color=\"#28BE48\">按住 <b>[ SPACE 或 E ]</b> 并<b>右键点击</b></font>建筑，即可<b>搜刮</b>、<b>压制</b>、<b>拆除</b>和<b>攻击</b>。",
+ "pvp_help_trapdisarming_right_msg": "按住 <b>[ SPACE ]</b> 并<b>右键点击</b>进行<b>拆除</b><br/><br/>任何幸存者都可以拆除已发现的陷阱。拆除失败将触发陷阱。"
 }

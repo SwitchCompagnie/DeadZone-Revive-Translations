@@ -11844,5 +11844,9 @@
  "btn_touch_heal": "Lecz",
  "bld_touch_construct": "Buduj",
  "bld_touch_rotate": "Obróć",
- "maintenance_timer": "PRZERWA TECHNICZNA"
+ "maintenance_timer": "PRZERWA TECHNICZNA",
+ "msg_right_click_search": "PRZESZUKAJ [ PRAWY KLIK ]",
+ "msg_right_click_disarm": "<font color=\"#DCDCDC\">ROZBRÓJ PUŁAPKĘ:</font> %s [ PRAWY KLIK ]",
+ "pvp_help_interaction_right_msg": "<font color=\"#28BE48\">Przytrzymaj <b>[ SPACJA lub E ]</b> i <b>KLIKNIJ PRAWYM</b></font>, aby <b>PRZESZUKIWAĆ</b>, <b>TŁUMIĆ</b>, <b>ROZBRAJAĆ</b> i <b>ATAKOWAĆ</b> budynki podczas najazdów na obozy.",
+ "pvp_help_trapdisarming_right_msg": "Przytrzymaj <b>[ SPACJA ]</b> i <b>KLIKNIJ PRAWYM</b>, aby <b>ROZBROIĆ</b><br/><br/>Wykryte pułapki może rozbroić każdy Ocalały. Nieudane rozbrajanie spowoduje odpalenie pułapki."
 }
