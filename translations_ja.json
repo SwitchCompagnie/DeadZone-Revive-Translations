@@ -11843,5 +11843,6 @@
  "tooltip.outside_temperature": "外気温",
  "btn_touch_heal": "治療",
  "bld_touch_construct": "建設",
- "bld_touch_rotate": "回転"
+ "bld_touch_rotate": "回転",
+ "maintenance_timer": "メンテナンス"
 }

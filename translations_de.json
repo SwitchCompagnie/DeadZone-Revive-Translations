@@ -11843,5 +11843,6 @@
  "tooltip.outside_temperature": "Außentemperatur",
  "btn_touch_heal": "Heilen",
  "bld_touch_construct": "Bauen",
- "bld_touch_rotate": "Drehen"
+ "bld_touch_rotate": "Drehen",
+ "maintenance_timer": "WARTUNG"
 }

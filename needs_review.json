@@ -368,7 +368,8 @@
   "options_gen_temperature_unit",
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
-  "achievements.gearLockout_1_desc"
+  "achievements.gearLockout_1_desc",
+  "maintenance_timer"
  ],
  "el": [
   "crafting_pick_ok",
@@ -738,7 +739,8 @@
   "options_gen_temperature_unit",
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
-  "achievements.gearLockout_1_desc"
+  "achievements.gearLockout_1_desc",
+  "maintenance_timer"
  ],
  "es": [
   "crafting_pick_ok",
@@ -1109,7 +1111,8 @@
   "options_gen_temperature_unit",
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
-  "achievements.gearLockout_1_desc"
+  "achievements.gearLockout_1_desc",
+  "maintenance_timer"
  ],
  "fr": [
   "crafting_pick_ok",
@@ -1483,7 +1486,8 @@
   "options_gen_temperature_unit",
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
-  "achievements.gearLockout_1_desc"
+  "achievements.gearLockout_1_desc",
+  "maintenance_timer"
  ],
  "it": [
   "crafting_pick_ok",
@@ -1854,7 +1858,8 @@
   "options_gen_temperature_unit",
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
-  "achievements.gearLockout_1_desc"
+  "achievements.gearLockout_1_desc",
+  "maintenance_timer"
  ],
  "ja": [
   "crafting_pick_ok",
@@ -2224,7 +2229,8 @@
   "options_gen_temperature_unit",
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
-  "achievements.gearLockout_1_desc"
+  "achievements.gearLockout_1_desc",
+  "maintenance_timer"
  ],
  "ko": [
   "crafting_pick_ok",
@@ -2594,7 +2600,8 @@
   "options_gen_temperature_unit",
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
-  "achievements.gearLockout_1_desc"
+  "achievements.gearLockout_1_desc",
+  "maintenance_timer"
  ],
  "nl": [
   "crafting_pick_ok",
@@ -2964,7 +2971,8 @@
   "options_gen_temperature_unit",
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
-  "achievements.gearLockout_1_desc"
+  "achievements.gearLockout_1_desc",
+  "maintenance_timer"
  ],
  "pl": [
   "crafting_pick_ok",
@@ -3334,7 +3342,8 @@
   "options_gen_temperature_unit",
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
-  "achievements.gearLockout_1_desc"
+  "achievements.gearLockout_1_desc",
+  "maintenance_timer"
  ],
  "pt": [
   "crafting_pick_ok",
@@ -3705,7 +3714,8 @@
   "options_gen_temperature_unit",
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
-  "achievements.gearLockout_1_desc"
+  "achievements.gearLockout_1_desc",
+  "maintenance_timer"
  ],
  "ru": [
   "crafting_pick_ok",
@@ -4075,7 +4085,8 @@
   "options_gen_temperature_unit",
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
-  "achievements.gearLockout_1_desc"
+  "achievements.gearLockout_1_desc",
+  "maintenance_timer"
  ],
  "tr": [
   "crafting_pick_ok",
@@ -4445,7 +4456,8 @@
   "options_gen_temperature_unit",
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
-  "achievements.gearLockout_1_desc"
+  "achievements.gearLockout_1_desc",
+  "maintenance_timer"
  ],
  "zh": [
   "crafting_pick_ok",
@@ -4815,6 +4827,7 @@
   "options_gen_temperature_unit",
   "msg_touch_heal",
   "achievements.gearLockout_1_name",
-  "achievements.gearLockout_1_desc"
+  "achievements.gearLockout_1_desc",
+  "maintenance_timer"
  ]
 }

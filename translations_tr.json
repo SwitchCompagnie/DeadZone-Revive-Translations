@@ -11843,5 +11843,6 @@
  "tooltip.outside_temperature": "Dış sıcaklık",
  "btn_touch_heal": "İyileştir",
  "bld_touch_construct": "İnşa et",
- "bld_touch_rotate": "Döndür"
+ "bld_touch_rotate": "Döndür",
+ "maintenance_timer": "BAKIM"
 }
