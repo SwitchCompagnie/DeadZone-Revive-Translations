@@ -11843,5 +11843,6 @@
  "tooltip.outside_temperature": "Temperatura na zewnątrz",
  "btn_touch_heal": "Lecz",
  "bld_touch_construct": "Buduj",
- "bld_touch_rotate": "Obróć"
+ "bld_touch_rotate": "Obróć",
+ "maintenance_timer": "PRZERWA TECHNICZNA"
 }

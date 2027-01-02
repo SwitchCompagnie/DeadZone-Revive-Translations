@@ -11843,5 +11843,6 @@
  "tooltip.outside_temperature": "Температура снаружи",
  "btn_touch_heal": "Лечить",
  "bld_touch_construct": "Построить",
- "bld_touch_rotate": "Повернуть"
+ "bld_touch_rotate": "Повернуть",
+ "maintenance_timer": "ОБСЛУЖИВАНИЕ"
 }

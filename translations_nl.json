@@ -11843,5 +11843,6 @@
  "tooltip.outside_temperature": "Buitentemperatuur",
  "btn_touch_heal": "Genezen",
  "bld_touch_construct": "Bouwen",
- "bld_touch_rotate": "Draaien"
+ "bld_touch_rotate": "Draaien",
+ "maintenance_timer": "ONDERHOUD"
 }

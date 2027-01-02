@@ -11843,5 +11843,6 @@
  "tooltip.outside_temperature": "室外温度",
  "btn_touch_heal": "治疗",
  "bld_touch_construct": "建造",
- "bld_touch_rotate": "旋转"
+ "bld_touch_rotate": "旋转",
+ "maintenance_timer": "维护"
 }

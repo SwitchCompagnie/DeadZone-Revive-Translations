@@ -11843,5 +11843,6 @@
  "tooltip.outside_temperature": "Εξωτερική θερμοκρασία",
  "btn_touch_heal": "Θεραπεία",
  "bld_touch_construct": "Κατασκευή",
- "bld_touch_rotate": "Στροφή"
+ "bld_touch_rotate": "Στροφή",
+ "maintenance_timer": "ΣΥΝΤΗΡΗΣΗ"
 }
