@@ -373,7 +373,8 @@
   "msg_right_click_search",
   "msg_right_click_disarm",
   "pvp_help_interaction_right_msg",
-  "pvp_help_trapdisarming_right_msg"
+  "pvp_help_trapdisarming_right_msg",
+  "crafting_owned"
  ],
  "el": [
   "crafting_pick_ok",
@@ -748,7 +749,8 @@
   "msg_right_click_search",
   "msg_right_click_disarm",
   "pvp_help_interaction_right_msg",
-  "pvp_help_trapdisarming_right_msg"
+  "pvp_help_trapdisarming_right_msg",
+  "crafting_owned"
  ],
  "es": [
   "crafting_pick_ok",
@@ -1124,7 +1126,8 @@
   "msg_right_click_search",
   "msg_right_click_disarm",
   "pvp_help_interaction_right_msg",
-  "pvp_help_trapdisarming_right_msg"
+  "pvp_help_trapdisarming_right_msg",
+  "crafting_owned"
  ],
  "fr": [
   "crafting_pick_ok",
@@ -1503,7 +1506,8 @@
   "msg_right_click_search",
   "msg_right_click_disarm",
   "pvp_help_interaction_right_msg",
-  "pvp_help_trapdisarming_right_msg"
+  "pvp_help_trapdisarming_right_msg",
+  "crafting_owned"
  ],
  "it": [
   "crafting_pick_ok",
@@ -1879,7 +1883,8 @@
   "msg_right_click_search",
   "msg_right_click_disarm",
   "pvp_help_interaction_right_msg",
-  "pvp_help_trapdisarming_right_msg"
+  "pvp_help_trapdisarming_right_msg",
+  "crafting_owned"
  ],
  "ja": [
   "crafting_pick_ok",
@@ -2254,7 +2259,8 @@
   "msg_right_click_search",
   "msg_right_click_disarm",
   "pvp_help_interaction_right_msg",
-  "pvp_help_trapdisarming_right_msg"
+  "pvp_help_trapdisarming_right_msg",
+  "crafting_owned"
  ],
  "ko": [
   "crafting_pick_ok",
@@ -2629,7 +2635,8 @@
   "msg_right_click_search",
   "msg_right_click_disarm",
   "pvp_help_interaction_right_msg",
-  "pvp_help_trapdisarming_right_msg"
+  "pvp_help_trapdisarming_right_msg",
+  "crafting_owned"
  ],
  "nl": [
   "crafting_pick_ok",
@@ -3004,7 +3011,8 @@
   "msg_right_click_search",
   "msg_right_click_disarm",
   "pvp_help_interaction_right_msg",
-  "pvp_help_trapdisarming_right_msg"
+  "pvp_help_trapdisarming_right_msg",
+  "crafting_owned"
  ],
  "pl": [
   "crafting_pick_ok",
@@ -3379,7 +3387,8 @@
   "msg_right_click_search",
   "msg_right_click_disarm",
   "pvp_help_interaction_right_msg",
-  "pvp_help_trapdisarming_right_msg"
+  "pvp_help_trapdisarming_right_msg",
+  "crafting_owned"
  ],
  "pt": [
   "crafting_pick_ok",
@@ -3755,7 +3764,8 @@
   "msg_right_click_search",
   "msg_right_click_disarm",
   "pvp_help_interaction_right_msg",
-  "pvp_help_trapdisarming_right_msg"
+  "pvp_help_trapdisarming_right_msg",
+  "crafting_owned"
  ],
  "ru": [
   "crafting_pick_ok",
@@ -4130,7 +4140,8 @@
   "msg_right_click_search",
   "msg_right_click_disarm",
   "pvp_help_interaction_right_msg",
-  "pvp_help_trapdisarming_right_msg"
+  "pvp_help_trapdisarming_right_msg",
+  "crafting_owned"
  ],
  "tr": [
   "crafting_pick_ok",
@@ -4505,7 +4516,8 @@
   "msg_right_click_search",
   "msg_right_click_disarm",
   "pvp_help_interaction_right_msg",
-  "pvp_help_trapdisarming_right_msg"
+  "pvp_help_trapdisarming_right_msg",
+  "crafting_owned"
  ],
  "zh": [
   "crafting_pick_ok",
@@ -4880,6 +4892,7 @@
   "msg_right_click_search",
   "msg_right_click_disarm",
   "pvp_help_interaction_right_msg",
-  "pvp_help_trapdisarming_right_msg"
+  "pvp_help_trapdisarming_right_msg",
+  "crafting_owned"
  ]
 }

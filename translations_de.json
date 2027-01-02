@@ -11848,5 +11848,6 @@
  "msg_right_click_search": "SUCHEN [ RECHTSKLICK ]",
  "msg_right_click_disarm": "<font color=\"#DCDCDC\">FALLE ENTSCHÄRFEN:</font> %s [ RECHTSKLICK ]",
  "pvp_help_interaction_right_msg": "<font color=\"#28BE48\">Halte <b>[ LEERTASTE oder E ]</b> und <b>RECHTSKLICKE</b></font>, um bei Überfällen Gebäude zu <b>PLÜNDERN</b>, zu <b>UNTERDRÜCKEN</b>, zu <b>ENTSCHÄRFEN</b> und <b>ANZUGREIFEN</b>.",
- "pvp_help_trapdisarming_right_msg": "Halte <b>[ LEERTASTE ]</b> und <b>RECHTSKLICKE</b> zum <b>ENTSCHÄRFEN</b><br/><br/>Entdeckte Fallen können von jedem Überlebenden entschärft werden. Ein fehlgeschlagener Versuch löst die Falle aus."
+ "pvp_help_trapdisarming_right_msg": "Halte <b>[ LEERTASTE ]</b> und <b>RECHTSKLICKE</b> zum <b>ENTSCHÄRFEN</b><br/><br/>Entdeckte Fallen können von jedem Überlebenden entschärft werden. Ein fehlgeschlagener Versuch löst die Falle aus.",
+ "crafting_owned": "Im Besitz: %s"
 }

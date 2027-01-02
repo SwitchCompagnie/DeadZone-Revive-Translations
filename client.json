@@ -913,5 +913,6 @@
  "msg_right_click_search": "SEARCH [ RIGHT CLICK ]",
  "msg_right_click_disarm": "<font color=\"#DCDCDC\">DISARM TRAP:</font> %s [ RIGHT CLICK ]",
  "pvp_help_interaction_right_msg": "<font color=\"#28BE48\">Hold <b>[ SPACE or E ]</b> and <b>RIGHT CLICK</b></font> to <b>SCAVENGE</b>, <b>SUPPRESS</b>, <b>DISARM</b> and <b>ATTACK</b> buildings during compound raids.",
- "pvp_help_trapdisarming_right_msg": "Hold <b>[ SPACE ]</b> and <b>RIGHT CLICK</b> to <b>DISARM</b><br/><br/>Traps that have been spotted can be disarmed by any survivor. A failed disarm will result in the trap going off."
+ "pvp_help_trapdisarming_right_msg": "Hold <b>[ SPACE ]</b> and <b>RIGHT CLICK</b> to <b>DISARM</b><br/><br/>Traps that have been spotted can be disarmed by any survivor. A failed disarm will result in the trap going off.",
+ "crafting_owned": "Owned: %s"
 }
