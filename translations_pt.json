@@ -11844,5 +11844,9 @@
  "btn_touch_heal": "Curar",
  "bld_touch_construct": "Construir",
  "bld_touch_rotate": "Girar",
- "maintenance_timer": "MANUTENÇÃO"
+ "maintenance_timer": "MANUTENÇÃO",
+ "msg_right_click_search": "PROCURAR [ CLIQUE DIR. ]",
+ "msg_right_click_disarm": "<font color=\"#DCDCDC\">DESARMAR ARMADILHA:</font> %s [ CLIQUE DIREITO ]",
+ "pvp_help_interaction_right_msg": "<font color=\"#28BE48\">Segure <b>[ ESPAÇO ou E ]</b> e <b>CLIQUE COM O DIREITO</b></font> para <b>VASCULHAR</b>, <b>SUPRIMIR</b>, <b>DESARMAR</b> e <b>ATACAR</b> prédios durante invasões.",
+ "pvp_help_trapdisarming_right_msg": "Segure <b>[ ESPAÇO ]</b> e <b>CLIQUE COM O DIREITO</b> para <b>DESARMAR</b><br/><br/>Armadilhas avistadas podem ser desarmadas por qualquer sobrevivente. Um desarme falho aciona a armadilha."
 }

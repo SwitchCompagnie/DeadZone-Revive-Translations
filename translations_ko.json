@@ -11844,5 +11844,9 @@
  "btn_touch_heal": "치료",
  "bld_touch_construct": "건설",
  "bld_touch_rotate": "회전",
- "maintenance_timer": "점검"
+ "maintenance_timer": "점검",
+ "msg_right_click_search": "수색 [ 우클릭 ]",
+ "msg_right_click_disarm": "<font color=\"#DCDCDC\">함정 해제:</font> %s [ 우클릭 ]",
+ "pvp_help_interaction_right_msg": "기지 습격 중 <font color=\"#28BE48\"><b>[ SPACE 또는 E ]</b>를 누른 채 <b>우클릭</b></font>하여 건물을 <b>약탈</b>, <b>제압</b>, <b>해제</b>, <b>공격</b>하세요.",
+ "pvp_help_trapdisarming_right_msg": "<b>[ SPACE ]</b>를 누른 채 <b>우클릭</b>하여 <b>해제</b><br/><br/>발견된 함정은 어떤 생존자든 해제할 수 있습니다. 해제에 실패하면 함정이 작동합니다."
 }

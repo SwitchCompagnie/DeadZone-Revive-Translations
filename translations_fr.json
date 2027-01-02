@@ -11844,5 +11844,9 @@
  "btn_touch_heal": "Soigner",
  "bld_touch_construct": "Construire",
  "bld_touch_rotate": "Pivoter",
- "maintenance_timer": "MAINTENANCE"
+ "maintenance_timer": "MAINTENANCE",
+ "msg_right_click_search": "FOUILLER [ CLIC DROIT ]",
+ "msg_right_click_disarm": "<font color=\"#DCDCDC\">DÉSAMORCER :</font> %s [ CLIC DROIT ]",
+ "pvp_help_interaction_right_msg": "<font color=\"#28BE48\">Maintenez <b>[ ESPACE ou E ]</b> et <b>FAITES UN CLIC DROIT</b></font> pour <b>FOUILLER</b>, <b>NEUTRALISER</b>, <b>DÉSAMORCER</b> et <b>ATTAQUER</b> les bâtiments durant les raids.",
+ "pvp_help_trapdisarming_right_msg": "Maintenez <b>[ ESPACE ]</b> et <b>FAITES UN CLIC DROIT</b> pour <b>DÉSAMORCER</b><br/><br/>Tout survivant peut désamorcer un piège repéré. Un échec déclenche le piège."
 }
