@@ -11848,5 +11848,6 @@
  "msg_right_click_search": "ARA [ SAĞ TIK ]",
  "msg_right_click_disarm": "<font color=\"#DCDCDC\">TUZAĞI ETKİSİZ KIL:</font> %s [ SAĞ TIK ]",
  "pvp_help_interaction_right_msg": "Kamp baskınları sırasında binaları <b>YAĞMALAMAK</b>, <b>BASTIRMAK</b>, <b>ETKİSİZ KILMAK</b> ve onlara <b>SALDIRMAK</b> için <font color=\"#28BE48\"><b>[ SPACE veya E ]</b> tuşunu basılı tut ve <b>SAĞ TIKLA</b></font>.",
- "pvp_help_trapdisarming_right_msg": "<b>ETKİSİZ KILMAK</b> için <b>[ SPACE ]</b> tuşunu basılı tut ve <b>SAĞ TIKLA</b><br/><br/>Tespit edilen tuzaklar herhangi bir hayatta kalan tarafından etkisiz hale getirilebilir. Başarısız bir deneme tuzağın patlamasına yol açar."
+ "pvp_help_trapdisarming_right_msg": "<b>ETKİSİZ KILMAK</b> için <b>[ SPACE ]</b> tuşunu basılı tut ve <b>SAĞ TIKLA</b><br/><br/>Tespit edilen tuzaklar herhangi bir hayatta kalan tarafından etkisiz hale getirilebilir. Başarısız bir deneme tuzağın patlamasına yol açar.",
+ "crafting_owned": "Sahip olunan: %s"
 }

@@ -11848,5 +11848,6 @@
  "msg_right_click_search": "CERCA [ CLIC DESTRO ]",
  "msg_right_click_disarm": "<font color=\"#DCDCDC\">DISINNESCA TRAPPOLA:</font> %s [ CLIC DESTRO ]",
  "pvp_help_interaction_right_msg": "<font color=\"#28BE48\">Tieni premuto <b>[ SPAZIO o E ]</b> e <b>CLICCA COL DESTRO</b></font> per <b>SACCHEGGIARE</b>, <b>SOPPRIMERE</b>, <b>DISINNESCARE</b> e <b>ATTACCARE</b> edifici durante i raid al compound.",
- "pvp_help_trapdisarming_right_msg": "Tieni premuto <b>[ SPAZIO ]</b> e <b>CLICCA COL DESTRO</b> per <b>DISINNESCARE</b><br/><br/>Le trappole individuate possono essere disinnescate da qualsiasi sopravvissuto. Un disinnesco fallito farà scattare la trappola."
+ "pvp_help_trapdisarming_right_msg": "Tieni premuto <b>[ SPAZIO ]</b> e <b>CLICCA COL DESTRO</b> per <b>DISINNESCARE</b><br/><br/>Le trappole individuate possono essere disinnescate da qualsiasi sopravvissuto. Un disinnesco fallito farà scattare la trappola.",
+ "crafting_owned": "Posseduti: %s"
 }
